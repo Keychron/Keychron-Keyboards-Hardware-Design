@@ -42,6 +42,24 @@
 | `V3_UK_PCB-20260110.dwg` | UK PCB 2D CAD drawing |
 | `V3_US_Full_Model-20260110.stp` | US full keyboard 3D CAD model |
 | `V3_US_PCB-20260110.dwg` | US PCB 2D CAD drawing |
+| `V3_JP_PCB-20241013.dwg` | JP PCB 2D CAD drawing |
+| `V3_JP_Plate-20240730.dwg` | JP plate 2D CAD drawing |
+| `V3_JP_Plate-20240730.dxf` | JP plate DXF drawing |
+| `V3_JP_Plate-20240730.pdf` | JP plate reference drawing |
+| `V3_Non_Knob_Version_JP_Full-Model-20221013.stp` | JP non-knob full keyboard 3D CAD model |
+| `V3_Non_Knob_Version_UK_Full-Model-20221013.stp` | UK non-knob full keyboard 3D CAD model |
+| `V3_Non_Knob_Version_US_Full-Model-20221013.stp` | US non-knob full keyboard 3D CAD model |
+| `V3_UK_PCB-20241013.dwg` | UK PCB 2D CAD drawing |
+| `V3_UK_Plate-20240730.dwg` | UK plate 2D CAD drawing |
+| `V3_UK_Plate-20240730.dxf` | UK plate DXF drawing |
+| `V3_UK_Plate-20240730.pdf` | UK plate reference drawing |
+| `V3_US_Bottom_Case-20221013.stp` | US bottom case 3D CAD model |
+| `V3_US_PCB-20241013.dwg` | US PCB 2D CAD drawing |
+| `V3_US_Plate-20240730.dwg` | US plate 2D CAD drawing |
+| `V3_US_Plate-20240730.dxf` | US plate DXF drawing |
+| `V3_US_Plate-20240730.pdf` | US plate reference drawing |
+| `V3_US_Top_Case-20261208.stp` | US top case 3D CAD model |
+
 
 ## Downloads
 
@@ -66,6 +84,24 @@
 | `V3_UK_PCB-20260110.dwg` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_UK_PCB-20260110.dwg |
 | `V3_US_Full_Model-20260110.stp` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_US_Full_Model-20260110.stp |
 | `V3_US_PCB-20260110.dwg` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_US_PCB-20260110.dwg |
+| `V3_JP_PCB-20241013.dwg` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_JP_PCB-20241013.dwg |
+| `V3_JP_Plate-20240730.dwg` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_JP_Plate-20240730.dwg |
+| `V3_JP_Plate-20240730.dxf` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_JP_Plate-20240730.dxf |
+| `V3_JP_Plate-20240730.pdf` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_JP_Plate-20240730.pdf |
+| `V3_Non_Knob_Version_JP_Full-Model-20221013.stp` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_Non_Knob_Version_JP_Full-Model-20221013.stp |
+| `V3_Non_Knob_Version_UK_Full-Model-20221013.stp` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_Non_Knob_Version_UK_Full-Model-20221013.stp |
+| `V3_Non_Knob_Version_US_Full-Model-20221013.stp` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_Non_Knob_Version_US_Full-Model-20221013.stp |
+| `V3_UK_PCB-20241013.dwg` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_UK_PCB-20241013.dwg |
+| `V3_UK_Plate-20240730.dwg` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_UK_Plate-20240730.dwg |
+| `V3_UK_Plate-20240730.dxf` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_UK_Plate-20240730.dxf |
+| `V3_UK_Plate-20240730.pdf` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_UK_Plate-20240730.pdf |
+| `V3_US_Bottom_Case-20221013.stp` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_US_Bottom_Case-20221013.stp |
+| `V3_US_PCB-20241013.dwg` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_US_PCB-20241013.dwg |
+| `V3_US_Plate-20240730.dwg` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_US_Plate-20240730.dwg |
+| `V3_US_Plate-20240730.dxf` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_US_Plate-20240730.dxf |
+| `V3_US_Plate-20240730.pdf` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_US_Plate-20240730.pdf |
+| `V3_US_Top_Case-20261208.stp` | http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/V-QMK-Series/V3/V3_US_Top_Case-20261208.stp |
+
 
 ## Opening the Files
 
