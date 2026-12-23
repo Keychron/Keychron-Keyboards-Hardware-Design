@@ -15,6 +15,7 @@ Study real CAD. Remix plates and cases. Design compatible accessories. Learn fro
 
 ## Latest Updates
 
+- **2026-12-23:** Added Z6-87 Ultra 8K files.
 - **2026-11-23:** Added LSA Profile files.
 - **2026-11-12:** Added more K1 Max files.
 - **2026-11-10:** Added K1 SE files.
@@ -144,6 +145,7 @@ If you're new, begin with one of these paths:
 | **V Ultra 8K Series** | Keyboard | V0 Ultra 8K, V1 Ultra 8K, V3 Ultra 8K, V5 Ultra 8K, V6 Ultra 8K, V10 Ultra 8K | README/model pages prepared for future CAD uploads |
 | **V Max Series** | Keyboard | V1 Max–V10 Max | Case, Plate, Encoder, Full Model, Stabilizer, OSA Keycap |
 | **P HE Series** | Hall Effect | P1 HE, P2 HE, P3 HE | Published files for P1 HE; README/model pages prepared for P2 HE and P3 HE |
+| **[Z Ultra 8K Series](Z-Ultra-8K-Series/README.md)** | Keyboard | [Z6-87 Ultra 8K](Z-Ultra-8K-Series/Z6-87%20Ultra%208K/README.md), [Z11 Ultra 8K](Z-Ultra-8K-Series/Z11%20Ultra%208K/README.md) | Aluminum Top Case, Aluminum Bottom Case, PCB, Plate, Full Model |
 | **[Special Series](Special-Series/README.md)** | Programmable Key / Split Keyboard | [Paw Key](Special-Series/Paw%20Key/README.md), [Orca Echo](Special-Series/Orca/README.md) | 3D CAD Model, Top Case, Bottom Case, PCB, Plate |
 | **Mouse Series** | Mouse | M1–M7, M2 Mini, M3 Mini, G1, G2, G3, G4, G5, G6 HE, G9 HE, BM22, BM24, BM25, BM27, Nape Pro (21 models) | Shell, Full Model, PTFE Files, Receiver Parts |
 
