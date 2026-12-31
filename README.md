@@ -151,7 +151,7 @@ If you're new, begin with one of these paths:
 | **[Special Series](Special-Series/README.md)** | Programmable Key / Split Keyboard | [Paw Key](Special-Series/Paw%20Key/README.md), [Orca Echo](Special-Series/Orca/README.md) | 3D CAD Model, Top Case, Bottom Case, PCB, Plate |
 | **Mouse Series** | Mouse | M1–M7, M2 Mini, M3 Mini, G1, G2, G3, G4, G5, G6 HE, G9 HE, BM22, BM24, BM25, BM27, Nape Pro (21 models) | Shell, Full Model, PTFE Files, Receiver Parts |
 
-**171 device models. 790+ design files. Source-available. Accessory-friendly.**
+**174 device models. 790+ design files. Source-available. Accessory-friendly.**
 ![Keychron keyboards structure design](docs/assets/keychron-keyboards-structures.webp)
 
 ## Paw Key
