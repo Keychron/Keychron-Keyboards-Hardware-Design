@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron J2 HE 8K Magnetic Switch Keyboard](https://www.keychron.com/products/keychron-j2-he-8k-magnetic-switch-keyboard)
 
+**Open-source firmware:** [Keychron MKF](https://github.com/Keychron/MKF) ([J2 HE 8K source, build and flash guide](https://github.com/Keychron/MKF/tree/main/apps/keychron/keyboard/keymap/j2_he_8k))
+
 ![Keychron J2 HE 8K](https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron_J2_HE_8K_1.jpg?v=1772265921)
 
 ## Specifications
@@ -19,6 +21,7 @@
 | Case Material | ABS plastic |
 | Keycaps | Cherry profile double-shot PBT |
 | Firmware | Keychron Launcher |
+| Firmware Source | [Keychron MKF (open source)](https://github.com/Keychron/MKF/tree/main/apps/keychron/keyboard/keymap/j2_he_8k) |
 
 ## Included Files
 
@@ -57,6 +60,7 @@
 
 ## Links
 
+- [Firmware Source (J2 HE 8K)](https://github.com/Keychron/MKF/tree/main/apps/keychron/keyboard/keymap/j2_he_8k)
 - [Product Page](https://www.keychron.com/products/keychron-j2-he-8k-magnetic-switch-keyboard)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 

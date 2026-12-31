@@ -15,6 +15,7 @@ Study real CAD. Remix plates and cases. Design compatible accessories. Learn fro
 
 ## Latest Updates
 
+- **2026-12-31:** Linked the Q HE 8K series and J2 HE 8K model pages to their open-source firmware, [Keychron MKF](https://github.com/Keychron/MKF).
 - **2026-12-23:** Added Z6-87 Ultra 8K files.
 - **2026-12-08:** Added more V3 files.
 - **2026-11-23:** Added LSA Profile files.
@@ -280,6 +281,7 @@ See the [LICENSE](LICENSE) file for full terms.
 - [Keychron Firmware (2.4 GHz wireless boards)](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron)
 - [Keychron Firmware (Hall Effect boards)](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron)
 - [Keychron Firmware (ZMK)](https://github.com/Keychron/zmk)
+- [Keychron Firmware (MKF, magnetic switch 8K boards)](https://github.com/Keychron/MKF)
 - [Open source gaming mouse firmware (ZGM）](https://zgm.gg/)
 
 ---

@@ -6,9 +6,13 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 
 ## Available Models
 
-| Model | Layout | Size | Knob | Firmware |
-|---|---|---|---|---|
-| [J2 HE 8K](./J2%20HE%208K/README.md) | 75% | Compact | Yes | Keychron Launcher |
+| Model | Layout | Size | Knob | Firmware | Firmware Source |
+|---|---|---|---|---|---|
+| [J2 HE 8K](./J2%20HE%208K/README.md) | 75% | Compact | Yes | Keychron Launcher | [MKF](https://github.com/Keychron/MKF/tree/main/apps/keychron/keyboard/keymap/j2_he_8k) |
+
+## Open-Source Firmware
+
+The J2 HE 8K is supported by [Keychron Magnetic Keyboard Firmware (MKF)](https://github.com/Keychron/MKF), Keychron's open-source firmware for 8K magnetic switch keyboards. Use the **Firmware Source** link above to open the source code, build IDs, and flashing guide for this model.
 
 ## Repository Contents
 
@@ -49,4 +53,5 @@ See the [LICENSE](../LICENSE) file for full terms.
 
 - [J2 HE 8K Product Page](https://www.keychron.com/products/keychron-j2-he-8k-magnetic-switch-keyboard)
 - [Open Source Design Center](https://www.keychron.com/collections/keychron-open-source)
+- [J HE 8K Series Firmware (MKF, open source)](https://github.com/Keychron/MKF)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

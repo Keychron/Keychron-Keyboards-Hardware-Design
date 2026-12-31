@@ -6,14 +6,18 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 
 ## Available Models
 
-| Model | Layout | Size | Knob | Firmware |
-|---|---|---|---|---|
-| [Q1 HE 8K](./Q1%20HE%208K/README.md) | 75% | Compact | Yes | Keychron Launcher |
-| [Q2 HE 8K](./Q2%20HE%208K/README.md) | 65% | Compact | Yes | Keychron Launcher |
-| [Q3 HE 8K](./Q3%20HE%208K/README.md) | 80% | TKL | Yes | Keychron Launcher |
-| [Q5 HE 8K](./Q5%20HE%208K/README.md) | 96% | Compact | Yes | Keychron Launcher |
-| [Q6 HE 8K](./Q6%20HE%208K/README.md) | 100% | Full-size | Yes | Keychron Launcher |
-| [Q16 HE 8K](./Q16%20HE%208K/README.md) | 65% | Compact | Yes | Keychron Launcher |
+| Model | Layout | Size | Knob | Firmware | Firmware Source |
+|---|---|---|---|---|---|
+| [Q1 HE 8K](./Q1%20HE%208K/README.md) | 75% | Compact | Yes | Keychron Launcher | [MKF](https://github.com/Keychron/MKF/tree/main/apps/keychron/keyboard/keymap/q1_he_8k) |
+| [Q2 HE 8K](./Q2%20HE%208K/README.md) | 65% | Compact | Yes | Keychron Launcher | [MKF](https://github.com/Keychron/MKF/tree/main/apps/keychron/keyboard/keymap/q2_he_8k) |
+| [Q3 HE 8K](./Q3%20HE%208K/README.md) | 80% | TKL | Yes | Keychron Launcher | [MKF](https://github.com/Keychron/MKF/tree/main/apps/keychron/keyboard/keymap/q3_he_8k) |
+| [Q5 HE 8K](./Q5%20HE%208K/README.md) | 96% | Compact | Yes | Keychron Launcher | [MKF](https://github.com/Keychron/MKF/tree/main/apps/keychron/keyboard/keymap/q5_he_8k) |
+| [Q6 HE 8K](./Q6%20HE%208K/README.md) | 100% | Full-size | Yes | Keychron Launcher | [MKF](https://github.com/Keychron/MKF/tree/main/apps/keychron/keyboard/keymap/q6_he_8k) |
+| [Q16 HE 8K](./Q16%20HE%208K/README.md) | 65% | Compact | Yes | Keychron Launcher | [MKF](https://github.com/Keychron/MKF/tree/main/apps/keychron/keyboard/keymap/q16_he_8k) |
+
+## Open-Source Firmware
+
+Every model in this series is supported by [Keychron Magnetic Keyboard Firmware (MKF)](https://github.com/Keychron/MKF), Keychron's open-source firmware for 8K magnetic switch keyboards. Use the **Firmware Source** links above to open the source code, build IDs, and flashing guide for each model.
 
 ## Repository Contents
 
@@ -70,4 +74,5 @@ See the [LICENSE](../LICENSE) file for full terms.
 
 - [Q HE 8K Collection](https://www.keychron.com/collections/q-he-8k-series)
 - [Open Source Design Center](https://www.keychron.com/collections/keychron-open-source)
+- [Q HE 8K Series Firmware (MKF, open source)](https://github.com/Keychron/MKF)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
