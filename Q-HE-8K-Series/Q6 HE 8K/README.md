@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron Q6 HE 8K](https://www.keychron.com/products/keychron-q6-he-8k-magnetic-switch-keyboard)
 
+**Open-source firmware:** [Keychron MKF](https://github.com/Keychron/MKF) ([Q6 HE 8K source, build and flash guide](https://github.com/Keychron/MKF/tree/main/apps/keychron/keyboard/keymap/q6_he_8k))
+
 ![Q6 HE 8K](https://www.keychron.com/cdn/shop/files/Keychron_Q6_HE_8K_Full_Size_Keychron_Ultra-fast_Lime_Magnetic_Switch_Keyboard-Black1.jpg?crop=center&height=1200&v=1763429855&width=1200)
 
 ## Current Repository Status
@@ -30,9 +32,11 @@
 | Switch Type | Keychron Ultra-fast Lime Magnetic Switch |
 | Knob | Yes |
 | Firmware | Keychron Launcher |
+| Firmware Source | [Keychron MKF (open source)](https://github.com/Keychron/MKF/tree/main/apps/keychron/keyboard/keymap/q6_he_8k) |
 
 ## Links
 
+- [Firmware Source (Q6 HE 8K)](https://github.com/Keychron/MKF/tree/main/apps/keychron/keyboard/keymap/q6_he_8k)
 - [Series Overview](../README.md)
 - [Q HE 8K Collection](https://www.keychron.com/collections/q-he-8k-series)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

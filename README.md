@@ -15,6 +15,7 @@ Study real CAD. Remix plates and cases. Design compatible accessories. Learn fro
 
 ## Latest Updates
 
+- **2026-12-31:** Linked the Q HE 8K series and J2 HE 8K model pages to their open-source firmware, [Keychron MKF](https://github.com/Keychron/MKF).
 - **2026-12-23:** Added Z6-87 Ultra 8K files.
 - **2026-12-08:** Added more V3 files.
 - **2026-11-23:** Added LSA Profile files.
@@ -150,7 +151,7 @@ If you're new, begin with one of these paths:
 | **[Special Series](Special-Series/README.md)** | Programmable Key / Split Keyboard | [Paw Key](Special-Series/Paw%20Key/README.md), [Orca Echo](Special-Series/Orca/README.md) | 3D CAD Model, Top Case, Bottom Case, PCB, Plate |
 | **Mouse Series** | Mouse | M1–M7, M2 Mini, M3 Mini, G1, G2, G3, G4, G5, G6 HE, G9 HE, BM22, BM24, BM25, BM27, Nape Pro (21 models) | Shell, Full Model, PTFE Files, Receiver Parts |
 
-**171 device models. 790+ design files. Source-available. Accessory-friendly.**
+**174 device models. 790+ design files. Source-available. Accessory-friendly.**
 ![Keychron keyboards structure design](docs/assets/keychron-keyboards-structures.webp)
 
 ## Paw Key
@@ -280,6 +281,7 @@ See the [LICENSE](LICENSE) file for full terms.
 - [Keychron Firmware (2.4 GHz wireless boards)](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron)
 - [Keychron Firmware (Hall Effect boards)](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron)
 - [Keychron Firmware (ZMK)](https://github.com/Keychron/zmk)
+- [Keychron Firmware (MKF, magnetic switch 8K boards)](https://github.com/Keychron/MKF)
 - [Open source gaming mouse firmware (ZGM）](https://zgm.gg/)
 
 ---
