@@ -99,11 +99,11 @@ p { margin: 0; }
 /* Top bar */
 .top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
 .top-in { display: flex; align-items: center; gap: 24px; min-height: 60px; }
-.brand { display: inline-flex; align-items: center; gap: 10px; font-family: var(--display); font-weight: 750; font-stretch: 112%; font-size: 1.05rem; text-decoration: none; white-space: nowrap; }
+.brand { display: inline-flex; align-items: center; gap: 14px; color: var(--ink); text-decoration: none; white-space: nowrap; }
 .brand:hover { color: var(--ink); }
-.brand-sub { font-weight: 500; color: var(--muted); }
-.brand-key { width: 16px; height: 16px; border-radius: 4px; background: var(--ink); position: relative; flex: none; }
-.brand-key::after { content: ""; position: absolute; left: 3px; right: 3px; top: 2px; bottom: 4px; border-radius: 2px; background: var(--accent); }
+/* The Keychron wordmark, as used in the header of keychron.com. It takes the text colour, so it turns light in the dark theme. */
+.brand-logo { display: block; height: 24px; width: auto; }
+.brand-sub { padding-left: 14px; border-left: 1px solid var(--line); font-family: var(--display); font-weight: 500; font-stretch: 112%; font-size: 1rem; line-height: 1.5; color: var(--muted); }
 .nav { display: flex; gap: 22px; margin-left: auto; font-size: 0.95rem; }
 .nav a { text-decoration: none; color: var(--muted); white-space: nowrap; }
 .nav a:hover { color: var(--ink); }
