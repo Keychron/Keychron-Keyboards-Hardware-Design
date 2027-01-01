@@ -4,6 +4,8 @@
 
 **Product page:** [Lemokey L1](https://www.keychron.com/products/lemokey-l1-qmk-via-wireless-custom-gaming-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([L1 source](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/lemokey/l1))
+
 ![Lemokey L1](https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Lemokey-L1-black.jpg?v=1710125438)
 
 ## Specifications
@@ -18,6 +20,7 @@
 | Connectivity | Bluetooth 5.1 / 2.4 GHz / USB-C |
 | Hot-swap | Yes |
 | Firmware | QMK / VIA |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/lemokey/l1) |
 
 ## Included Files
 

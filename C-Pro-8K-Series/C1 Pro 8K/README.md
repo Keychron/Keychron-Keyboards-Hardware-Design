@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron C1 Pro 8K](https://www.keychron.com/collections/keychron-c-series-keyboard-s1/products/keychron-c1-pro-8k-qmk-wired-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([C1 Pro 8K source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/c1_pro_8k))
+
 ![C1 Pro 8K](https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-C1-Pro-8K-QMK-VIA-Wired-Mechanical-Keyboard---1.jpg?v=1749028021)
 
 ## Current Status
@@ -20,6 +22,7 @@ When files are published for this model, they will typically appear in formats s
 
 ## Links
 
+- [Firmware Source (C1 Pro 8K)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/c1_pro_8k)
 - [Series Overview](../README.md)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 

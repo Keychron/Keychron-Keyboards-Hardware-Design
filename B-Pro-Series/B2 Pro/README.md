@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron B2 Pro Ultra-Slim Wireless Keyboard](https://www.keychron.com/products/keychron-b2-pro-ultra-slim-wireless-keyboard)
 
+**Open-source firmware:** [Keychron ZMK Firmware](https://github.com/Keychron/zmk/tree/keychron_bpro) ([B2 Pro source](https://github.com/Keychron/zmk/tree/keychron_bpro/app/boards/shields/keychron/b2), [`b2n` variant](https://github.com/Keychron/zmk/tree/keychron_bpro/app/boards/shields/keychron/b2n))
+
 ![Keychron B2 Pro](https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-B2-Pro-Space-Gray.jpg?v=1746776368)
 
 ## Specifications
@@ -20,6 +22,7 @@
 | Battery | 800 mAh rechargeable li-polymer |
 | Wireless Working Time | Up to 300 hours |
 | Firmware | Keychron Launcher / ZMK |
+| Firmware Source | Keychron ZMK (open source): [`b2`](https://github.com/Keychron/zmk/tree/keychron_bpro/app/boards/shields/keychron/b2) / [`b2n`](https://github.com/Keychron/zmk/tree/keychron_bpro/app/boards/shields/keychron/b2n) |
 
 ## Included Files
 
@@ -50,6 +53,8 @@
 
 ## Links
 
+- [Firmware Source (B2 Pro)](https://github.com/Keychron/zmk/tree/keychron_bpro/app/boards/shields/keychron/b2)
+- [Firmware Source (B2 Pro, `b2n` variant)](https://github.com/Keychron/zmk/tree/keychron_bpro/app/boards/shields/keychron/b2n)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 
 ## License

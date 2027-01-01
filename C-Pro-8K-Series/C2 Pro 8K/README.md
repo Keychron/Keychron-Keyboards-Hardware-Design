@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron C2 Pro 8K](https://www.keychron.com/collections/keychron-c-series-keyboard-s1/products/keychron-c2-pro-8k-qmk-via-wired-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([C2 Pro 8K source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/c2_pro_8k))
+
 ![C2 Pro 8K](https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-C2-Pro-8K-QMK-Wired-Mechanical-Keyboard-1.jpg?v=1750219270)
 
 ## Current Status
@@ -20,6 +22,7 @@ When files are published for this model, they will typically appear in formats s
 
 ## Links
 
+- [Firmware Source (C2 Pro 8K)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/c2_pro_8k)
 - [Series Overview](../README.md)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 

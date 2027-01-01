@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron K10 QMK VIA Wireless Mechanical Keyboard Version 2](https://www.keychron.com/products/keychron-k10-qmk-via-wireless-mechanical-keyboard-version-2)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([K10 QMK source](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k10_version_2))
+
 ![Keychron K10 QMK](https://www.keychron.com/cdn/shop/files/K10X-Iconic-Features.jpg?crop=center&height=1200&v=1768815642&width=1200)
 
 ## Specifications
@@ -17,6 +19,7 @@
 | Connectivity | Bluetooth 5.2 / USB-C |
 | Hot-swap | Yes |
 | Firmware | QMK / VIA / Keychron Launcher |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k10_version_2) |
 
 ## Repository Status
 
@@ -48,6 +51,7 @@ CAD files for this model have not been added to this repository yet. This folder
 
 ## Links
 
+- [Firmware Source (K10 QMK)](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k10_version_2)
 - [Series Overview](../README.md)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 

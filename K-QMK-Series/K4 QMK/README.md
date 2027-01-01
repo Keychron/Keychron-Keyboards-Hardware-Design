@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron K4 QMK Wireless Mechanical Keyboard Version 3](https://www.keychron.com/products/keychron-k4-qmk-wireless-mechanical-keyboard-version-3)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([K4 QMK source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k4_version_3))
+
 ![Keychron K4 QMK](https://www.keychron.com/cdn/shop/files/K4X-Iconic-Features.jpg?crop=center&height=1200&v=1768816301&width=1200)
 
 ## Specifications
@@ -17,6 +19,7 @@
 | Connectivity | Bluetooth 5.2 / USB-C |
 | Hot-swap | Yes |
 | Firmware | QMK / Keychron Launcher |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k4_version_3) |
 
 ## Included Files
 
@@ -40,6 +43,7 @@
 
 ## Links
 
+- [Firmware Source (K4 QMK)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k4_version_3)
 - [Series Overview](../README.md)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 

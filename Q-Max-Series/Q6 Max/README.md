@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron Q6 Max](https://www.keychron.com/products/keychron-q6-max-qmk-via-wireless-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([Q6 Max source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q6_max))
+
 ![Q6 Max](https://www.keychron.com/cdn/shop/files/Q6-Max-Iconic-Features.jpg?crop=center&height=1200&v=1753252758&width=1200)
 
 ## Included Files
@@ -53,6 +55,7 @@
 
 ## Links
 
+- [Firmware Source (Q6 Max)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q6_max)
 - [Series Overview](../README.md)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 

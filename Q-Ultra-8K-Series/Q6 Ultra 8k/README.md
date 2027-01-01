@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron Q6 Ultra 8K](https://www.keychron.com/products/keychron-q6-ultra-8k-wireless-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron ZMK Firmware](https://github.com/Keychron/zmk/tree/rtl8762g) (Q6 Ultra 8K source: [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q6_ultra_ansi), [ISO](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q6_ultra_iso), [JIS](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q6_ultra_jis))
+
 <p align="center">
   <img src="https://www.keychron.com/cdn/shop/files/Keychron-Q6-Ultra-8K-Features.jpg?crop=center&height=900&v=1767600682&width=1400" alt="Keychron Q6 Ultra 8K" width="900">
 </p>
@@ -18,6 +20,7 @@
 | Polling Rate | 8,000 Hz |
 | Battery Life | Up to 660 hours |
 | Firmware | ZMK / Keychron Launcher |
+| Firmware Source | Keychron ZMK (open source): [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q6_ultra_ansi) / [ISO](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q6_ultra_iso) / [JIS](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q6_ultra_jis) |
 
 ## Included Files
 
@@ -65,6 +68,9 @@
 
 ## Links
 
+- [Firmware Source (Q6 Ultra 8K, ANSI)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q6_ultra_ansi)
+- [Firmware Source (Q6 Ultra 8K, ISO)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q6_ultra_iso)
+- [Firmware Source (Q6 Ultra 8K, JIS)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q6_ultra_jis)
 - [Series Overview](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design/tree/main/Q-Ultra-8K-Series)
 - [Q Ultra 8K Collection](https://www.keychron.com/collections/q-ultra-8k-series)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

@@ -6,14 +6,18 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 
 ## Available Models
 
-| Model | Layout | Size | Knob | Firmware |
-|---|---|---|---|---|
-| [Q1 Ultra 8K](./Q1%20Ultra%208k/README.md) | 75% | Compact | Yes | ZMK |
-| [Q3 Ultra 8K](./Q3%20Ultra%208k/README.md) | TKL | 80% | Yes | ZMK |
-| [Q5 Ultra 8K](./Q5%20Ultra%208k/README.md) | 96% | Compact | Yes | ZMK |
-| [Q6 Ultra 8K](./Q6%20Ultra%208k/README.md) | Full-size | 100% | Yes | ZMK |
-| [Q11 Ultra 8K](./Q11%20Ultra%208k/README.md) | Split | 75% | Yes | ZMK |
-| [Q13 Ultra 8K](./Q13%20Ultra%208k/README.md) | 96% Alice | Alice | Yes | ZMK |
+| Model | Layout | Size | Knob | Firmware | Firmware Source |
+|---|---|---|---|---|---|
+| [Q1 Ultra 8K](./Q1%20Ultra%208k/README.md) | 75% | Compact | Yes | ZMK | [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q1_ultra_ansi) / [ISO](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q1_ultra_iso) / [JIS](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q1_ultra_jis) |
+| [Q3 Ultra 8K](./Q3%20Ultra%208k/README.md) | TKL | 80% | Yes | ZMK | [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q3_ultra_ansi) / [ISO](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q3_ultra_iso) / [JIS](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q3_ultra_jis) |
+| [Q5 Ultra 8K](./Q5%20Ultra%208k/README.md) | 96% | Compact | Yes | ZMK | [ISO](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q5_ultra_iso) / [JIS](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q5_ultra_jis) |
+| [Q6 Ultra 8K](./Q6%20Ultra%208k/README.md) | Full-size | 100% | Yes | ZMK | [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q6_ultra_ansi) / [ISO](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q6_ultra_iso) / [JIS](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q6_ultra_jis) |
+| [Q11 Ultra 8K](./Q11%20Ultra%208k/README.md) | Split | 75% | Yes | ZMK | — |
+| [Q13 Ultra 8K](./Q13%20Ultra%208k/README.md) | 96% Alice | Alice | Yes | ZMK | [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q13_ultra_ansi) |
+
+## Open-Source Firmware
+
+This series runs [Keychron ZMK Firmware](https://github.com/Keychron/zmk/tree/rtl8762g), Keychron's open-source ZMK firmware for the Ultra 8K boards. Use the **Firmware Source** links above to open the source code for each linked model and layout.
 
 ## Repository Contents
 
@@ -70,4 +74,5 @@ See the [LICENSE](../LICENSE) file for full terms.
 
 - [Q Ultra 8K Collection](https://www.keychron.com/collections/q-ultra-8k-series)
 - [Open Source Design Center](https://www.keychron.com/collections/keychron-open-source)
+- [Q Ultra 8K Series Firmware (ZMK)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

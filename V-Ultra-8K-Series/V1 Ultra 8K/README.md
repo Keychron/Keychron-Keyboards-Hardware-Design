@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron V1 Ultra 8K](https://www.keychron.com/products/keychron-v1-ultra-8k-wireless-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron ZMK Firmware](https://github.com/Keychron/zmk/tree/rtl8762g) (V1 Ultra 8K source: [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_v1_ultra_ansi), [ISO](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_v1_ultra_iso), [JIS](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_v1_ultra_jis))
+
 ![V1 Ultra 8K](https://www.keychron.com/cdn/shop/files/V1-Ultra-8K-Features.jpg?crop=center&height=1200&v=1768873724&width=1200)
 
 ## Current Repository Status
@@ -30,9 +32,13 @@
 | Switch Type | Keychron Silk POM Switch |
 | Knob | Yes |
 | Firmware | ZMK open-source firmware |
+| Firmware Source | Keychron ZMK (open source): [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_v1_ultra_ansi) / [ISO](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_v1_ultra_iso) / [JIS](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_v1_ultra_jis) |
 
 ## Links
 
+- [Firmware Source (V1 Ultra 8K, ANSI)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_v1_ultra_ansi)
+- [Firmware Source (V1 Ultra 8K, ISO)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_v1_ultra_iso)
+- [Firmware Source (V1 Ultra 8K, JIS)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_v1_ultra_jis)
 - [Series Overview](../README.md)
 - [V Ultra 8K Collection](https://www.keychron.com/collections/v-ultra-8k-series)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

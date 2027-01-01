@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron Q2 HE](https://www.keychron.com/products/keychron-q2-he-qmk-wireless-custom-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([Q2 HE source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q2_he))
+
 ![Q2 HE](https://www.keychron.com/cdn/shop/files/Q2-HE-Iconic-Features.jpg?crop=center&height=1200&v=1754886504&width=1200)
 
 ## Specifications
@@ -16,6 +18,7 @@
 | Switch Type | Magnetic / Hall Effect |
 | Connectivity | 2.4 GHz / Bluetooth / USB-C |
 | Firmware | Keychron Launcher / QMK |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q2_he) |
 
 ## Current Repository Status
 
@@ -32,6 +35,7 @@
 
 ## Links
 
+- [Firmware Source (Q2 HE)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q2_he)
 - [Series Overview](../README.md)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 

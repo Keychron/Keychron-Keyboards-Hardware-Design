@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron K2 Ultra 8K](https://www.keychron.com/products/keychron-k2-ultra-8k-wireless-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron ZMK Firmware](https://github.com/Keychron/zmk/tree/rtl8762g) (K2 Ultra 8K source: [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_k2_ultra_ansi), [ISO](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_k2_ultra_iso), [JIS](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_k2_ultra_jis))
+
 ![K2 Ultra 8K](https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-K2-Ultra-Features-1.jpg?v=1781071795)
 
 ## Specifications
@@ -21,6 +23,7 @@
 | Polling Rate | 8000 Hz / 2000 Hz / 1000 Hz |
 | Battery | 4000 mAh, up to 760 hours |
 | Firmware | ZMK / Keychron Launcher |
+| Firmware Source | Keychron ZMK (open source): [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_k2_ultra_ansi) / [ISO](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_k2_ultra_iso) / [JIS](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_k2_ultra_jis) |
 
 ## Included Files
 
@@ -56,6 +59,9 @@
 
 ## Links
 
+- [Firmware Source (K2 Ultra 8K, ANSI)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_k2_ultra_ansi)
+- [Firmware Source (K2 Ultra 8K, ISO)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_k2_ultra_iso)
+- [Firmware Source (K2 Ultra 8K, JIS)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_k2_ultra_jis)
 - [K Ultra 8K Collection](https://www.keychron.com/collections/k-ultra-8k-series)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 

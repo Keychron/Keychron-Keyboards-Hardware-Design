@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron Q5 Ultra 8K](https://www.keychron.com/products/keychron-q5-ultra-8k-wireless-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron ZMK Firmware](https://github.com/Keychron/zmk/tree/rtl8762g) (Q5 Ultra 8K source: [ISO](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q5_ultra_iso), [JIS](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q5_ultra_jis))
+
 ![Q5 Ultra 8K](https://www.keychron.com/cdn/shop/files/Q5_Ultra-_features.jpg?crop=center&height=1200&v=1772618604&width=1200)
 
 ## Current Repository Status
@@ -30,9 +32,12 @@
 | Single-Key Scan Rate | 256 kHz |
 | Battery Life | Up to 660 hours |
 | Firmware | ZMK open-source firmware |
+| Firmware Source | Keychron ZMK (open source): [ISO](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q5_ultra_iso) / [JIS](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q5_ultra_jis) |
 
 ## Links
 
+- [Firmware Source (Q5 Ultra 8K, ISO)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q5_ultra_iso)
+- [Firmware Source (Q5 Ultra 8K, JIS)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q5_ultra_jis)
 - [Series Overview](../README.md)
 - [Q Ultra 8K Collection](https://www.keychron.com/collections/q-ultra-8k-series)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

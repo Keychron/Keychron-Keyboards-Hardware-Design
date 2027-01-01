@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron K2 QMK Wireless Mechanical Keyboard Version 3](https://www.keychron.com/products/keychron-k2-qmk-wireless-mechanical-keyboard-version-3)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([K2 QMK source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k2_version_3))
+
 ![Keychron K2 QMK](https://cdn.shopify.com/s/files/1/0059/0630/1017/files/K2-Version-3-QMK-2.jpg?v=1739757875)
 
 ## Included Files
@@ -47,6 +49,7 @@
 
 ## Links
 
+- [Firmware Source (K2 QMK)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k2_version_3)
 - [Series Overview](../README.md)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 

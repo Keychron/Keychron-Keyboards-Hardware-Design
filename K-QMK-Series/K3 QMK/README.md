@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron K3 QMK Wireless Mechanical Keyboard Version 3](https://www.keychron.com/products/keychron-k3-qmk-wireless-mechanical-keyboard-version-3)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([K3 QMK source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k3_version_3))
+
 ![Keychron K3 QMK](https://www.keychron.com/cdn/shop/files/K3X-Iconic-Features.jpg?crop=center&height=1200&v=1764056062&width=1200)
 
 ## Specifications
@@ -17,6 +19,7 @@
 | Connectivity | Bluetooth 5.2 / USB-C |
 | Hot-swap | Yes |
 | Firmware | QMK / Keychron Launcher |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k3_version_3) |
 
 ## Repository Status
 
@@ -33,6 +36,7 @@ CAD files for this model have not been added to this repository yet. This folder
 
 ## Links
 
+- [Firmware Source (K3 QMK)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k3_version_3)
 - [Series Overview](../README.md)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 

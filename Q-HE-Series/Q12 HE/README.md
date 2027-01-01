@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron Q12 HE](https://www.keychron.com/products/keychron-q12-he-qmk-wireless-custom-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([Q12 HE source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q12_he))
+
 ![Q12 HE](https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron_Q12_HE_Wireless_QMK_Custom_Magnetic_Switch_Keyboard-3.jpg?v=1754620571)
 
 ## Specifications
@@ -15,6 +17,7 @@
 | Switch Type | Magnetic / Hall Effect |
 | Connectivity | 2.4 GHz / Bluetooth / USB-C |
 | Firmware | Keychron Launcher / QMK |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q12_he) |
 
 ## Included Files
 
@@ -55,6 +58,7 @@
 
 ## Links
 
+- [Firmware Source (Q12 HE)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q12_he)
 - [Series Overview](../README.md)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 

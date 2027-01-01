@@ -8,12 +8,12 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 
 | Model | Layout | Size | Knob | Firmware |
 |---|---|---|---|---|
-| [Q0 HE](./Q0%20HE/README.md) | Numpad | 27-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron/q0_he) |
+| [Q0 HE](./Q0%20HE/README.md) | Numpad | 27-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q0_he) |
 | [Q1 HE](./Q1%20HE/README.md) | 75% | 82-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron/q1_he) |
-| [Q2 HE](./Q2%20HE/README.md) | 65% | 67-key | Yes | — |
-| [Q12 HE](./Q12%20HE/README.md) | 96% | 100-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron/q12_he) |
+| [Q2 HE](./Q2%20HE/README.md) | 65% | 67-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q2_he) |
+| [Q12 HE](./Q12%20HE/README.md) | 96% | 100-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q12_he) |
 | [Q3 HE](./Q3%20HE/README.md) | TKL | 87-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron/q3_he) |
-| [Q4 HE](./Q4%20HE/README.md) | 60% | 61-key | Yes | — |
+| [Q4 HE](./Q4%20HE/README.md) | 60% | 61-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q4_he) |
 | [Q5 HE](./Q5%20HE/README.md) | 96% | 97-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron/q5_he) |
 | [Q6 HE](./Q6%20HE/README.md) | Full-size | 104-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron/q6_he) |
 

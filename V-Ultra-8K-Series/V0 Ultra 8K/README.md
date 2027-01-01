@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron V0 Ultra 8K](https://www.keychron.com/products/keychron-v0-ultra-8k-wireless-custom-number-pad)
 
+**Open-source firmware:** [Keychron ZMK Firmware](https://github.com/Keychron/zmk/tree/rtl8762g) (V0 Ultra 8K source: [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_v0_ultra_ansi))
+
 ![V0 Ultra 8K](https://www.keychron.com/cdn/shop/files/Keychron-V0-Ultra-8K-Features.jpg?crop=center&height=1200&v=1772076822&width=1200)
 
 ## Current Repository Status
@@ -30,9 +32,11 @@
 | Switch Type | Keychron Silk POM Switch |
 | Knob | Yes |
 | Firmware | ZMK open-source firmware |
+| Firmware Source | Keychron ZMK (open source): [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_v0_ultra_ansi) |
 
 ## Links
 
+- [Firmware Source (V0 Ultra 8K, ANSI)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_v0_ultra_ansi)
 - [Series Overview](../README.md)
 - [V Ultra 8K Collection](https://www.keychron.com/collections/v-ultra-8k-series)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

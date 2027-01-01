@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron K0 Max](https://www.keychron.com/products/keychron-k0-max-qmk-wireless-custom-number-pad)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([K0 Max source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k0_max))
+
 ![K0 Max](https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron_K0_Max_Numpad_Layout_QMK_VIA_Wireless_Custom_Mechanical_Keyboard_1.jpg?v=1751204036)
 
 ## Specifications
@@ -15,6 +17,7 @@
 | Knob | Yes |
 | Connectivity | Bluetooth / 2.4 GHz / USB-C |
 | Firmware | QMK / VIA |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k0_max) |
 
 ## Included Files
 
@@ -55,6 +58,7 @@
 
 ## Links
 
+- [Firmware Source (K0 Max)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k0_max)
 - [Series Overview](../README.md)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 

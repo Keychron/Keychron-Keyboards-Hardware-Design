@@ -4,6 +4,8 @@
 
 **Product page:** [Lemokey P3 HE](https://www.keychron.com/products/lemokey-p3-he-wireless-magnetic-switch-custom-gaming-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([P3 HE source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/lemokey/p3_he))
+
 ![P3 HE](https://www.keychron.com/cdn/shop/files/Lemokey-P3-HE-Iconic-Features.jpg?crop=center&height=1200&v=1768352358&width=1200)
 
 ## Specifications
@@ -15,6 +17,7 @@
 | Switch Type | Magnetic / Hall Effect |
 | Connectivity | 2.4 GHz / Bluetooth / USB-C |
 | Firmware | Keychron Launcher / QMK |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/lemokey/p3_he) |
 
 ## Current Repository Status
 
@@ -31,6 +34,7 @@
 
 ## Links
 
+- [Firmware Source (P3 HE)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/lemokey/p3_he)
 - [Series Overview](../README.md)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 

@@ -6,12 +6,16 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 
 ## Available Models
 
-| Model | Layout | Size | Knob | Firmware |
-|---|---|---|---|---|
-| [V1 8K](./V1%208K/README.md) | 75% | Compact | Yes | QMK |
-| [V3 8K](./V3%208K/README.md) | 80% | TKL | Yes | QMK |
-| [V5 8K](./V5%208K/README.md) | 96% | Compact | Yes | QMK |
-| [V6 8K](./V6%208K/README.md) | 100% | Full-size | Yes | QMK |
+| Model | Layout | Size | Knob | Firmware | Firmware Source |
+|---|---|---|---|---|---|
+| [V1 8K](./V1%208K/README.md) | 75% | Compact | Yes | QMK | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/v1_8k) |
+| [V3 8K](./V3%208K/README.md) | 80% | TKL | Yes | QMK | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/v3_8k) |
+| [V5 8K](./V5%208K/README.md) | 96% | Compact | Yes | QMK | — |
+| [V6 8K](./V6%208K/README.md) | 100% | Full-size | Yes | QMK | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/v6_8k) |
+
+## Open-Source Firmware
+
+This series runs [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware), Keychron's open-source QMK firmware for Keychron and Lemokey keyboards. Use the **Firmware Source** links above to open the source code for each linked model.
 
 ## Repository Contents
 
@@ -62,4 +66,5 @@ See the [LICENSE](../LICENSE) file for full terms.
 
 - [V 8K Collection](https://www.keychron.com/collections/v-8k-series)
 - [Open Source Design Center](https://www.keychron.com/collections/keychron-open-source)
+- [V 8K Series Firmware (QMK)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

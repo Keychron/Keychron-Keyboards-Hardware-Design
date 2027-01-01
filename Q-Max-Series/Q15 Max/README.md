@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron Q15 Max](https://www.keychron.com/products/keychron-q15-max-qmk-wireless-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([Q15 Max source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q15_max))
+
 ![Q15 Max](https://www.keychron.com/cdn/shop/files/Keychron-Q15-Max-QMK-Ortholinear-Wireless-Custom-Mechanical-Keyboard-Aluminum-Black-Fully-Assembled-Knob-for-Mac-Windows-Linux-Gateron-Jupiter-Red.jpg?crop=center&height=1200&v=1719303271&width=1200)
 
 ## Current Repository Status
@@ -20,6 +22,7 @@
 | Polling Rate | 1,000 Hz |
 | Knob | Yes, dual knobs |
 | Firmware | QMK |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q15_max) |
 
 
 ## Downloads
@@ -38,6 +41,7 @@
 
 ## Links
 
+- [Firmware Source (Q15 Max)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q15_max)
 - [Series Overview](../README.md)
 - [Q Max Collection](https://www.keychron.com/collections/keychron-q-max-series-keyboard)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

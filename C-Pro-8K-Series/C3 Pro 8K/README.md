@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron C3 Pro 8K](https://www.keychron.com/products/keychron-c3-pro-8k-qmk-wired-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([C3 Pro 8K source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/c3_pro_8k))
+
 ![C3 Pro 8K](https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-C3-Pro-8K-1.jpg?v=1748917477)
 
 ## Included Files
@@ -48,6 +50,7 @@
 
 ## Links
 
+- [Firmware Source (C3 Pro 8K)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/c3_pro_8k)
 - [Series Folder](../)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 

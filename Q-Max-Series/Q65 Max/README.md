@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron Q65 Max](https://www.keychron.com/products/keychron-q65-max-qmk-via-wireless-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([Q65 Max source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q65_max))
+
 ![Q65 Max](https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-Q65-Max-QMK-VIA-Custom-Mechanical-Keyboard-1.jpg)
 
 ## Specifications
@@ -19,6 +21,7 @@
 | Switch Support | Hot-swappable 3-pin and 5-pin MX mechanical switches |
 | Keycaps | KSA double-shot PBT |
 | Firmware | QMK |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q65_max) |
 
 ## Included Files
 
@@ -52,6 +55,7 @@
 
 ## Links
 
+- [Firmware Source (Q65 Max)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q65_max)
 - [Series Overview](../README.md)
 - [Q Max Collection](https://www.keychron.com/collections/keychron-q-max-series-keyboard)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

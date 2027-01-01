@@ -2,6 +2,8 @@
 
 > Ultra-slim 75% tri-mode wireless mechanical keyboard with 8K polling, ZMK firmware, Keychron Launcher support, and low-profile mechanical switches.
 
+**Open-source firmware:** [Keychron ZMK Firmware](https://github.com/Keychron/zmk/tree/rtl8762g) (J9 Ultra 8K source: [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_j9_ultra_ansi))
+
 ![Keychron J9 Ultra 8K](https://up.img.heidiancdn.com/o_1js9f294u1ri61gs51m7nim51bs90054e57.jpg?imageView2/2/w/1600/ignore-error/1)
 
 ## Included Files
@@ -38,6 +40,7 @@
 
 ## Links
 
+- [Firmware Source (J9 Ultra 8K, ANSI)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_j9_ultra_ansi)
 - [Series Overview](../README.md)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 
