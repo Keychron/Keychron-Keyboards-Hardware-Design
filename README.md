@@ -172,14 +172,6 @@ If you're new, begin with one of these paths:
 
 ![Keychron keyboards structure design](docs/assets/keychron-keyboards-structures.webp)
 
-## Paw Key
-
-[Keychron Big Kitty Paw Key hardware files](Special-Series/Paw%20Key/README.md) are now available in the Special Series.
-
-![Keychron Big Kitty Paw Key](https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-Big-Kitty-Paw-Key-1_8dad18f7-05b4-4f71-aca1-800e5e88b7ae.jpg?v=1755828007)
-
-[Download Paw Key 3D CAD model (.stp)](http://www.keychron.co:34568/keychron-github-assets/Keychron-Keyboards-Hardware-Design/Special-Series/Paw%20Key/paw%20luncher-20250805.stp)
-
 ## Directory Structure
 
 Every series has its own folder, and every model has a folder inside its series:
