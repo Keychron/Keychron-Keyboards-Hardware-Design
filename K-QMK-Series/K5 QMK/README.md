@@ -4,7 +4,7 @@
 
 **Product page:** [Keychron K5 QMK Wireless Mechanical Keyboard Version 2](https://www.keychron.com/products/keychron-k5-qmk-wireless-mechanical-keyboard-version-2)
 
-**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([K5 QMK source](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k5_version_2))
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([K5 QMK source](https://github.com/Keychron/qmk_firmware/tree/2025q3_dev/keyboards/keychron/k5_version_2), [backup on `wls_2025q1`](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k5_version_2))
 
 ![Keychron K5 QMK](https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-K5-Version-2-QMK-Ultra-Slim-Wireless-Custom-Mechanical-Keyboard_7c205dd6-3885-42ab-b20b-f499f76e2738.jpg?v=1727150310)
 
@@ -19,7 +19,7 @@
 | Connectivity | Bluetooth / USB-C |
 | Hot-swap | Yes |
 | Firmware | QMK / Keychron Launcher |
-| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k5_version_2) |
+| Firmware Source | Keychron QMK (open source): [`2025q3_dev`](https://github.com/Keychron/qmk_firmware/tree/2025q3_dev/keyboards/keychron/k5_version_2) / [`wls_2025q1` (backup)](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k5_version_2) |
 
 ## Included Files
 
@@ -59,7 +59,8 @@
 
 ## Links
 
-- [Firmware Source (K5 QMK)](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k5_version_2)
+- [Firmware Source (K5 QMK)](https://github.com/Keychron/qmk_firmware/tree/2025q3_dev/keyboards/keychron/k5_version_2)
+- [Firmware Source (K5 QMK, backup on `wls_2025q1`)](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k5_version_2)
 - [Series Overview](../README.md)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 

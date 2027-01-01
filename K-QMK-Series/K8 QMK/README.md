@@ -4,7 +4,7 @@
 
 **Product page:** [Keychron K8 QMK Wireless Mechanical Keyboard Version 2](https://www.keychron.com/products/keychron-k8-qmk-wireless-mechanical-keyboard-version-2)
 
-**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([K8 QMK source](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k8_version_2))
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([K8 QMK source](https://github.com/Keychron/qmk_firmware/tree/2025q3_dev/keyboards/keychron/k8_version_2), [backup on `wls_2025q1`](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k8_version_2))
 
 ![Keychron K8 QMK](https://www.keychron.com/cdn/shop/files/K8X-Iconic-Features.jpg?crop=center&height=1200&v=1764064043&width=1200)
 
@@ -19,7 +19,7 @@
 | Connectivity | Bluetooth 5.2 / USB-C |
 | Hot-swap | Yes |
 | Firmware | QMK / Keychron Launcher |
-| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k8_version_2) |
+| Firmware Source | Keychron QMK (open source): [`2025q3_dev`](https://github.com/Keychron/qmk_firmware/tree/2025q3_dev/keyboards/keychron/k8_version_2) / [`wls_2025q1` (backup)](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k8_version_2) |
 
 ## Downloads
 
@@ -36,7 +36,8 @@
 
 ## Links
 
-- [Firmware Source (K8 QMK)](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k8_version_2)
+- [Firmware Source (K8 QMK)](https://github.com/Keychron/qmk_firmware/tree/2025q3_dev/keyboards/keychron/k8_version_2)
+- [Firmware Source (K8 QMK, backup on `wls_2025q1`)](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k8_version_2)
 - [Series Overview](../README.md)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 
