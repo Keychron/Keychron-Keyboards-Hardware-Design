@@ -288,6 +288,7 @@ def render_formats(data: dict) -> str:
 
 
 def render_series(data: dict) -> str:
+    """One closed <details> per series: the row names the series, the panel lists its models."""
     out = []
     for series in data["series"]:
         chips = []
@@ -305,21 +306,27 @@ def render_series(data: dict) -> str:
                     f'title="{esc(model["name"])}: page published, files not uploaded yet">'
                     f'{esc(model["name"])}</a></li>'
                 )
-        meta = [plural(len(series["models"]), "model"), plural(series["files"], "file")]
-        firmware = "".join(
-            f'<a class="fw" href="{esc(FIRMWARE[kind][1])}" title="Firmware source: Keychron {kind}">{kind}</a>'
+        count = len(series["models"])
+        summary_title = f'{plural(count, "model")}, {plural(series["files"], "design file")}'
+        tags = "".join(f'<span class="fw">{kind}</span>' for kind in series["firmware"])
+        links = [f'<a href="{esc(series["url"])}">Series page</a>']
+        links += [
+            f'<a href="{esc(FIRMWARE[kind][1])}">{kind} firmware</a>'
             for kind in series["firmware"]
-        )
+        ]
         parts = ", ".join(series["parts"])
         out.append(
-            f'<section class="series" data-group="{series["group"]}">\n'
-            f'  <header class="series-head">\n'
-            f'    <h3><a href="{esc(series["url"])}">{esc(series["name"])}</a></h3>\n'
-            f'    <p class="series-meta">{esc(" · ".join(meta))}{" " + firmware if firmware else ""}</p>\n'
+            f'<details class="series" data-group="{series["group"]}">\n'
+            f'  <summary title="{esc(summary_title)}">'
+            f'<h3>{esc(series["name"])}</h3>{tags}'
+            f'<span class="series-n" data-total="{count}">{plural(count, "model")}</span>'
+            f'</summary>\n'
+            f'  <div class="series-body">\n'
+            f'    <ul class="chips">\n      ' + "\n      ".join(chips) + "\n    </ul>\n"
             + (f'    <p class="series-parts">{esc(parts)}</p>\n' if parts else "")
-            + f'  </header>\n'
-            f'  <ul class="chips">\n    ' + "\n    ".join(chips) + "\n  </ul>\n"
-            f'</section>'
+            + f'    <p class="series-links">{" ".join(links)}</p>\n'
+            f'  </div>\n'
+            f'</details>'
         )
     return "\n".join(out)
 
