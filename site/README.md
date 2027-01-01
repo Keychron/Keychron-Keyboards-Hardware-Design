@@ -1,6 +1,6 @@
 # Project website
 
-Source for the website that introduces this repository. It is published with GitHub Pages by the `Deploy Site` workflow on every push to `main`.
+Source for the website that introduces this repository: [hardware.keychron.com](https://hardware.keychron.com). It is published with GitHub Pages by the `Deploy Site` workflow on every push to `main`.
 
 ## How it works
 
