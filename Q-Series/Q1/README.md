@@ -17,7 +17,7 @@
 | Connectivity | USB-C wired |
 | Hot-swap | Yes |
 | Firmware | QMK / VIA |
-| Firmware Source | [Link](https://github.com/Keychron/qmk_firmware/tree/master/keyboards/keychron/q1) |
+| Firmware Source | [v1](https://github.com/Keychron/qmk_firmware/tree/master/keyboards/keychron/q1v1) / [v2](https://github.com/Keychron/qmk_firmware/tree/master/keyboards/keychron/q1v2) |
 
 ## Included Files
 
@@ -57,7 +57,8 @@
 
 ## Links
 
-- [Firmware Source (Q1)](https://github.com/Keychron/qmk_firmware/tree/master/keyboards/keychron/q1)
+- [Firmware Source (Q1 v1)](https://github.com/Keychron/qmk_firmware/tree/master/keyboards/keychron/q1v1)
+- [Firmware Source (Q1 v2)](https://github.com/Keychron/qmk_firmware/tree/master/keyboards/keychron/q1v2)
 - [Series Overview](../README.md)
 
 ## License

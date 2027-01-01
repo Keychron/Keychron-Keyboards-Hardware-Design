@@ -9,12 +9,11 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 | Model | Layout | Size | Versions | Firmware | Status |
 |---|---|---|---|---|---|
 | [K2 HE](./K2%20HE/README.md) | 75% | 84-key | Standard / Special Edition / ISO / Resin Edition / All-Wood Special Edition | [Link](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron/k2_he) | Files published |
+| [K3 HE](./K3%20HE/README.md) | 75% low-profile | — | Fully Assembled / Fully Assembled ISO | — | Files published |
 | [K4 HE](./K4%20HE/README.md) | 96% | 100-key | Standard / Special Edition | [Link](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron/k4_he) | Files published |
-| [K6 HE](./K6%20HE/README.md) | 65% | 68-key | Standard / Special Edition | [Link](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron/k6_he) | Folder only |
+| [K6 HE](./K6%20HE/README.md) | 65% | 68-key | Standard / Special Edition | [Link](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron/k6_he) | Files published |
 | [K8 HE](./K8%20HE/README.md) | TKL | 87-key | Standard / Special Edition | [Link](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron/k8_he) | Files published |
 | [K10 HE](./K10%20HE/README.md) | Full-size | 104-key | Standard / Special Edition | [Link](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron/k10_he) | Files published |
-
-`Folder only` means the model directory exists, but design files have not been uploaded yet.
 
 ## Current Product Lineup
 
@@ -23,6 +22,7 @@ The current K HE collection on Keychron includes the following K-series Hall Eff
 - [K2 HE](https://www.keychron.com/products/keychron-k2-he-wireless-magnetic-switch-keyboard)
 - [K2 HE Resin Edition](https://www.keychron.com/products/keychron-k2-he-wireless-magnetic-switch-custom-keyboard-resin-edition)
 - [K2 HE All-Wood Special Edition](https://www.keychron.com/products/keychron-k2-he-wireless-magnetic-switch-custom-keyboard-all-wood-special-edition)
+- [K3 HE](https://www.keychron.com/products/keychron-k3-he-wireless-magnetic-switch-custom-keyboard)
 - [K4 HE](https://www.keychron.com/products/keychron-k4-he-wireless-magnetic-switch-custom-keyboard)
 - [K6 HE](https://www.keychron.com/products/keychron-k6-he-wireless-magnetic-switch-custom-keyboard)
 - [K8 HE](https://www.keychron.com/products/keychron-k8-he-wireless-magnetic-switch-custom-keyboard)
@@ -53,6 +53,7 @@ For repository organization, K2 HE variant-specific design files are grouped und
 ```
 K-HE-Series/
 ├── K2 HE/
+├── K3 HE/
 ├── K4 HE/
 ├── K6 HE/
 ├── K8 HE/

@@ -62,3 +62,7 @@
 
 - [Firmware Source (K4 HE)](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron/k4_he)
 - [Series Overview](../README.md)
+
+## License
+
+This project is **source-available**. See the [LICENSE](../../LICENSE) for full terms.

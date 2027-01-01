@@ -21,20 +21,6 @@
 | Firmware | QMK / Keychron Launcher |
 | Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k8_version_2) |
 
-## Repository Status
-
-CAD files for this model have not been added to this repository yet. This folder is prepared so related hardware design files can be dropped in later.
-
-## Planned File Types
-
-| File Type | Purpose |
-|---|---|
-| `stp` / `step` | Case and assembly 3D models |
-| `dwg` | 2D plate and mechanical drawings |
-| `dxf` | Manufacturing-ready 2D geometry when available |
-| `pdf` | Reference drawings and dimension sheets |
-
-
 ## Downloads
 
 > **Download note:** If a download link does not respond, copy the link and paste it directly into your browser's address bar. All links below are hosted on Keychron's official server and are safe to use.

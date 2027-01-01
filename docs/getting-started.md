@@ -5,11 +5,17 @@ This guide is for anyone opening the repository for the first time and wanting a
 ## 1. Pick a Product Family
 
 Start by choosing the kind of hardware you want to explore:
-- `Q-Series/`, `Q-Pro-Series/`, `Q-HE-Series/`, `K-Pro-Series/`, `K-Max-Series/`, `K-HE-Series/`, `V-Max-Series/`, `P-HE-Series/`, and `L-Series/` for keyboard models and related parts
+- A keyboard series folder such as `Q-Series/`, `Q-Max-Series/`, `K-Pro-Series/`, or `V-Max-Series/`. The [model table on the front page](../README.md#whats-inside) lists every series and model.
 - `Mice/` for mouse shell and full-model files
-- `Keycap Profiles/` for reference documentation about profile shapes and naming
+- `Keycap Profiles/` for reference pages about profile shapes and naming, each with a profile model download
 
-If you want actual keycap STEP files, open a model directory that includes them, such as:
+Every model folder holds a `README.md` with a **Downloads** table. The CAD files are hosted on Keychron's file server and linked from that table. They are not stored in this Git repository, so cloning or downloading the repository does not fetch them.
+
+If a download link does not open when you click it, copy the link and paste it into your browser's address bar.
+
+Some model pages do not have files yet. The [Repository Inventory](repo-inventory.md) lists which models have files and which are still waiting for an upload.
+
+If you want actual keycap STEP files, open a model page that lists them, such as:
 - `K-Pro-Series/K8 Pro/` for `K8-Pro-Keycap.stp`
 - `K-Max-Series/K8 Max/` for `K8-Max-Keycap.stp`
 - `K-HE-Series/K2 HE/` for Cherry-profile and OSA keycap STEP files

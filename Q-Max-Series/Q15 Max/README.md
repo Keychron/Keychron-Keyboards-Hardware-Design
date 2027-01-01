@@ -8,11 +8,6 @@
 
 ![Q15 Max](https://www.keychron.com/cdn/shop/files/Keychron-Q15-Max-QMK-Ortholinear-Wireless-Custom-Mechanical-Keyboard-Aluminum-Black-Fully-Assembled-Knob-for-Mac-Windows-Linux-Gateron-Jupiter-Red.jpg?crop=center&height=1200&v=1719303271&width=1200)
 
-## Current Repository Status
-
-- This folder is ready for future hardware design uploads for the Q15 Max.
-- No local `stp`, `dwg`, `dxf`, `pdf`, or related CAD assets are included yet.
-
 ## Product Snapshot
 
 | Spec | Detail |
@@ -23,7 +18,6 @@
 | Knob | Yes, dual knobs |
 | Firmware | QMK |
 | Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q15_max) |
-
 
 ## Downloads
 

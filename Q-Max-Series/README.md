@@ -20,6 +20,8 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 | [Q13 Max](./Q13%20Max/README.md) | 96% Alice | Alice | Yes | QMK / VIA | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q13_max) |
 | [Q14 Max](./Q14%20Max/README.md) | 96% Alice Southpaw | Alice | Yes | QMK / VIA | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q14_max) |
 | [Q15 Max](./Q15%20Max/README.md) | Ortholinear | Compact | Yes | QMK / VIA | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q15_max) |
+| [Q60 Max](./Q60%20Max/README.md) | 60% | Compact | — | QMK / VIA | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q60_max) |
+| [Q65 Max](./Q65%20Max/README.md) | 65% | Compact | Yes | QMK / VIA | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q65_max) |
 
 ## Open-Source Firmware
 
@@ -41,15 +43,19 @@ This series folder currently includes model folders for:
 - [Q13 Max](./Q13%20Max/README.md)
 - [Q14 Max](./Q14%20Max/README.md)
 - [Q15 Max](./Q15%20Max/README.md)
+- [Q60 Max](./Q60%20Max/README.md)
+- [Q65 Max](./Q65%20Max/README.md)
 
-At the moment, only the Q6 Max folder includes published CAD files in this repository. The other model folders are ready for future `stp`, `dwg`, `dxf`, `pdf`, or related hardware uploads.
+Files are published model by model: open a model page to see its **Downloads** table. The [Repository Inventory](../docs/repo-inventory.md) lists which models in this series have files and which are still waiting for an upload.
 
 ## Download Files
 
 | File | Description | Format |
 |---|---|---|
-| **Plate** | Published switch mounting plate drawings | DWG / PDF |
-| **Future CAD assets** | Placeholder folders ready for case, plate, or full-model releases | STP / DWG / DXF / PDF |
+| **Top Case and Bottom Case** | 3D CAD models of the aluminum enclosure | STP |
+| **Plate** | Switch mounting plate drawings | DWG / DXF / PDF |
+| **PCB** | PCB outline drawings | DWG |
+| **Full Model** | Complete assembled 3D model | STP |
 
 ## Opening the Files
 
@@ -76,6 +82,8 @@ Q-Max-Series/
 ├── Q13 Max/
 ├── Q14 Max/
 ├── Q15 Max/
+├── Q60 Max/
+├── Q65 Max/
 └── README.md
 ```
 

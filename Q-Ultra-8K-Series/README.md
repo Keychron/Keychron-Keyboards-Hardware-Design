@@ -30,7 +30,7 @@ This series folder currently includes model folders for:
 - [Q11 Ultra 8K](./Q11%20Ultra%208k/README.md)
 - [Q13 Ultra 8K](./Q13%20Ultra%208k/README.md)
 
-At the moment, the Q3 Ultra 8K folder includes published case, plate, PCB, and full-model files, the Q6 Ultra 8K folder includes published plate files, and the Q11 Ultra 8K folder includes published case, plate, PCB, and full-model files. The other model folders are ready for future `stp`, `dwg`, `dxf`, `pdf`, or related hardware uploads.
+Files are published model by model: open a model page to see its **Downloads** table. The [Repository Inventory](../docs/repo-inventory.md) lists which models in this series have files and which are still waiting for an upload.
 
 ## Download Files
 
@@ -38,7 +38,7 @@ At the moment, the Q3 Ultra 8K folder includes published case, plate, PCB, and f
 |---|---|---|
 | **Plate** | Published switch mounting plate drawings | DWG / PDF |
 | **Case / Full model / PCB** | Published enclosure, full assembly, and PCB references | STP / DWG / DXF / PDF |
-| **Future CAD assets** | Placeholder folders ready for case, plate, or full-model releases | STP / DWG / DXF / PDF |
+| **Future CAD assets** | Model pages still waiting for case, plate, or full-model releases | STP / DWG / DXF / PDF |
 
 ## Opening the Files
 

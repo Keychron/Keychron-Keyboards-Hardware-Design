@@ -18,7 +18,7 @@
 | Polling Rate | 1000 Hz (wired) / 90 Hz (wireless) |
 | Hot-swap | Yes |
 | Firmware | QMK / VIA |
-| Firmware Source | [Link](https://github.com/Keychron/qmk_firmware/tree/bluetooth_playground/keyboards/keychron/q10_pro) |
+| Firmware Source | [Link](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/q10_pro) |
 
 ## Included Files
 
@@ -56,7 +56,7 @@
 
 ## Links
 
-- [Firmware Source (Q10 Pro)](https://github.com/Keychron/qmk_firmware/tree/bluetooth_playground/keyboards/keychron/q10_pro)
+- [Firmware Source (Q10 Pro)](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/q10_pro)
 - [Series Overview](../README.md)
 
 ## License

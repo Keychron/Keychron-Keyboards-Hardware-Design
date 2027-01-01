@@ -18,7 +18,7 @@
 | Polling Rate | 1000 Hz (2.4 GHz) |
 | Hot-swap | Yes |
 | Firmware | QMK / Keychron Launcher |
-| Firmware Source | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/k4_max) |
+| Firmware Source | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k4_max) |
 
 ## Repository Status
 
@@ -36,7 +36,7 @@ CAD files for this model have not been added to this repository yet. This folder
 ## Links
 
 - [Series Overview](../README.md)
-- [Firmware Source (K4 Max)](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/k4_max)
+- [Firmware Source (K4 Max)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k4_max)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 
 ## License

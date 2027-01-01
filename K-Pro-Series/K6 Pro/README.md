@@ -2,7 +2,7 @@
 
 > 65% wireless mechanical keyboard with QMK/VIA support, Bluetooth 5.1, and USB-C wired connectivity.
 
-**Product page:** [Keychron K6 Pro](https://www.keychron.com/pages/keychron-k6-pro-qmk-via-wireless-mechanical-keyboard)
+**Product page:** [Keychron K6 Pro](https://www.keychron.com/products/keychron-k6-pro-qmk-via-wireless-custom-mechanical-keyboard)
 
 ![K6 Pro](https://github.com/Keychron/ProductImage/blob/main/K_Pro/k6_pro.jpg?raw=true)
 

@@ -26,13 +26,14 @@ This series folder currently includes model folders for:
 - [V5 8K](./V5%208K/README.md)
 - [V6 8K](./V6%208K/README.md)
 
-The folders are ready for future `stp`, `dwg`, `dxf`, `pdf`, or related hardware uploads.
+Files are published model by model: open a model page to see its **Downloads** table. The [Repository Inventory](../docs/repo-inventory.md) lists which models in this series have files and which are still waiting for an upload.
 
 ## Download Files
 
 | File | Description | Format |
 |---|---|---|
-| **Future CAD assets** | Placeholder folders ready for case, plate, or full-model releases | STP / DWG / DXF / PDF |
+| **Published CAD files** | Case, plate, PCB, and full-model files on the model pages that list downloads | STP / DWG / DXF / PDF |
+| **Future CAD assets** | Model pages still waiting for case, plate, or full-model releases | STP / DWG / DXF / PDF |
 
 ## Opening the Files
 
