@@ -1,44 +1,37 @@
-name: Update Model Count Badge
+name: Update Generated Inventory
+
+# Rebuilds everything that is derived from the model pages: the inventory
+# document, the badge numbers, and the model table on the front page.
+# Nobody needs to run the script by hand after adding or changing a model.
 
 on:
   push:
     branches: [main]
   workflow_dispatch:
 
+concurrency:
+  group: update-generated-inventory
+  cancel-in-progress: false
+
 jobs:
-  count-models:
+  sync:
     runs-on: ubuntu-latest
     permissions:
       contents: write
 
     steps:
-      - name: Checkout repository
+      - name: Checkout latest main
         uses: actions/checkout@v4
+        with:
+          ref: main
 
-      - name: Count model directories
-        id: count
-        run: |
-          COUNT=$(python3 docs/scripts/repo_inventory.py count --device-only)
-          echo "Total models: $COUNT"
-          echo "count=$COUNT" >> "$GITHUB_OUTPUT"
+      - name: Rebuild inventory, badges and front-page model table
+        run: python3 docs/scripts/repo_inventory.py sync
 
-      - name: Write badge JSON
-        run: |
-          mkdir -p .github/badges
-          cat > .github/badges/model-count.json << EOF
-          {
-            "schemaVersion": 1,
-            "label": "models uploaded",
-            "message": "${{ steps.count.outputs.count }}",
-            "color": "brightgreen",
-            "namedLogo": "github"
-          }
-          EOF
-
-      - name: Commit badge update
+      - name: Commit generated files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add .github/badges/model-count.json
-          git diff --staged --quiet || git commit -m "chore: update model count badge [skip ci]"
+          git add README.md docs/repo-inventory.md .github/badges
+          git diff --staged --quiet || git commit -m "chore: update generated inventory [skip ci]"
           git push

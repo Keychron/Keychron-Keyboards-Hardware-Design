@@ -1,5 +1,10 @@
 name: Validate Inventory
 
+# Fails only on problems a person has to fix, such as a model folder with no
+# README. Counts, badges and the inventory document are rebuilt automatically
+# by the "Update Generated Inventory" workflow after a change reaches main,
+# so being out of date here is reported as a notice, not a failure.
+
 on:
   pull_request:
     branches: [main]
@@ -18,10 +23,10 @@ jobs:
         with:
           python-version: '3.x'
 
-      - name: Validate README counts
+      - name: Validate repository structure
         run: python3 docs/scripts/repo_inventory.py validate
 
-      - name: Validate generated inventory document
+      - name: Report whether generated files are current
         run: |
-          python3 docs/scripts/repo_inventory.py generate > /tmp/repo-inventory.md
-          diff -u docs/repo-inventory.md /tmp/repo-inventory.md
+          python3 docs/scripts/repo_inventory.py check || \
+            echo "::notice::Generated inventory files are out of date. They are rebuilt automatically once this change is on main."
