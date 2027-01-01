@@ -33,3 +33,6 @@ ehthumbs.db
 
 # Python cache from docs/scripts
 __pycache__/
+
+# Built website (python3 site/build.py)
+_site/

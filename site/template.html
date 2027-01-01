@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keychron Hardware Design | CAD files for keyboards and mice</title>
+<meta name="description" content="{{description}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Keychron Hardware Design">
+<meta property="og:title" content="Keychron Hardware Design">
+<meta property="og:description" content="{{description}}">
+{{head_extra}}
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2311161A'/%3E%3Crect x='7' y='6' width='18' height='17' rx='3' fill='%23F0591B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v={{asset_version}}">
+</head>
+<body>
+<a class="skip" href="#models">Skip to the model list</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top"><span class="brand-key" aria-hidden="true"></span>Keychron <span class="brand-sub">Hardware Design</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#inside">What is inside</a>
+      <a href="#models">Models</a>
+      <a href="#start">Get started</a>
+      <a href="#firmware">Firmware</a>
+      <a href="#license">License</a>
+    </nav>
+    <a class="btn btn-line" href="{{repo_url}}">GitHub{{stars}}</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero wrap">
+  <div class="sheet">
+    <div class="hero-head">
+      <div class="hero-title">
+        <p class="eyebrow">Keychron Hardware Design</p>
+        <h1>The real CAD files behind Keychron keyboards and mice</h1>
+      </div>
+      <div class="hero-side">
+        <p class="lead">Production design files for {{with_files}} models, free to download. Study how they are built, remix a plate or a case, or design an accessory that fits.</p>
+        <div class="actions">
+          <a class="btn btn-solid" href="#models">Find your model</a>
+          <a class="btn btn-line" href="{{repo_url}}">Open the repository</a>
+        </div>
+        <p class="fine">Source-available. Personal and educational use is allowed. <a href="#license">See what the license allows</a>.</p>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="assets/hero-1800.jpg" srcset="assets/hero-960.jpg 960w, assets/hero-1800.jpg 1800w" sizes="(min-width: 1260px) 1180px, 94vw" width="1800" height="962" alt="Four Keychron keyboards and two mice displayed on stone and wood blocks">
+    </figure>
+    {{title_block}}
+  </div>
+</section>
+
+<section class="inside" id="inside">
+  <div class="wrap inside-grid">
+    <div class="inside-text">
+      <p class="eyebrow">Contents</p>
+      <h2>What is in the files</h2>
+      <p>Every model page lists its downloads: full 3D models, cases, plates, PCBs, knobs and keycaps. The parts list counts every file once, under the part it covers.</p>
+
+      <table class="parts">
+        <caption>Parts list</caption>
+        <thead><tr><th scope="col">Part</th><th scope="col">Files</th></tr></thead>
+        <tbody>
+{{parts_rows}}
+        </tbody>
+      </table>
+
+      <h3 class="inside-sub">File formats</h3>
+      {{formats}}
+    </div>
+    <figure class="inside-photo">
+      <img src="assets/exploded-view.webp" width="2000" height="1125" loading="lazy" alt="Exploded view of a Keychron keyboard: keycaps, switches, top case, plate, foam, PCB, battery and bottom case">
+      <figcaption>How a Keychron keyboard stacks up, from keycaps to bottom case.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="models wrap" id="models">
+  <p class="eyebrow">Index</p>
+  <h2>Find your model</h2>
+  <p class="section-lead">{{total_models}} model pages in {{series_count}} series. Each model opens its page on GitHub, where the Downloads table lists every file.</p>
+
+  <div class="finder">
+    <div class="finder-search">
+      <label for="model-search">Search models</label>
+      <input id="model-search" type="search" placeholder="Try Q1 Max, K8 Pro or M6" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="finder-filters" role="group" aria-label="Filter by type">
+{{filters}}
+    </div>
+    <label class="finder-check" for="only-files"><input id="only-files" type="checkbox"> Only models with files</label>
+  </div>
+
+  <p class="legend">
+    <span class="legend-item"><span class="chip chip-demo">Model<span class="chip-n">12</span></span> number of design files</span>
+    <span class="legend-item"><span class="chip chip-pending chip-demo">Model</span> page published, files not uploaded yet</span>
+    <span class="legend-count" id="finder-count" role="status" aria-live="polite"></span>
+  </p>
+
+  <div class="series-list" id="series-list">
+{{series}}
+  </div>
+  <p class="finder-empty" id="finder-empty" hidden>No model matches that search. <a href="{{url_file_request}}">Request a model on GitHub</a>.</p>
+  <p class="section-foot">The full file list for every model is in the <a href="{{url_inventory}}">repository inventory</a>.</p>
+</section>
+
+<section class="start" id="start">
+  <div class="wrap start-grid">
+    <div>
+      <p class="eyebrow">Use</p>
+      <h2>What people do with them</h2>
+      <ul class="uses">
+        <li>Study real industrial design and hardware packaging files.</li>
+        <li>Create case, plate and accessory remixes.</li>
+        <li>Inspect dimensions, structure and component integration.</li>
+        <li>Build community mods and compatible add-ons.</li>
+      </ul>
+    </div>
+    <div>
+      <p class="eyebrow">Get started</p>
+      <h2>Three steps to a file on your screen</h2>
+      <ol class="steps">
+        <li><div><strong>Pick a model.</strong> Open its page from the <a href="#models">index above</a>. The Downloads table lists every file for that model.</div></li>
+        <li><div><strong>Download the files.</strong> They are served from Keychron's file server. If a link does not open, copy it into your browser's address bar.</div></li>
+        <li><div><strong>Open them in your CAD tool.</strong> STEP files open in FreeCAD, Fusion 360, SolidWorks and Onshape. The <a href="{{url_formats}}">File Format Guide</a> covers DWG, DXF and PDF.</div></li>
+      </ol>
+      <p class="guides">Guides: <a href="{{url_getting_started}}">Getting started</a> · <a href="{{url_formats}}">File formats</a> · <a href="{{url_printing}}">3D printing</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="firmware wrap" id="firmware">
+  <p class="eyebrow">Firmware</p>
+  <h2>The firmware is open too</h2>
+  <p class="section-lead">Most keyboards here run firmware you can read and build yourself. Each model page links to its source.</p>
+  <ul class="fwlist">
+{{firmware_rows}}
+  </ul>
+</section>
+
+<section class="license wrap" id="license">
+  <p class="eyebrow">License</p>
+  <h2>What the license allows</h2>
+  <div class="terms">
+    <div class="terms-col terms-yes">
+      <h3>Allowed</h3>
+      <ul>
+        <li>Personal and educational use.</li>
+        <li>Original compatible accessories and add-ons. They are not subject to the commercial-use restriction in the license.</li>
+      </ul>
+    </div>
+    <div class="terms-col terms-no">
+      <h3>Not allowed</h3>
+      <ul>
+        <li>Copying, manufacturing, selling or distributing Keychron keyboards or mice, or substantially similar products.</li>
+        <li>Using Keychron trademarks as your own branding.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="section-foot">This is a summary. The <a href="{{url_license}}">LICENSE</a> file has the full terms, and the <a href="{{url_license_faq}}">License FAQ</a> explains them in plain language.</p>
+</section>
+
+<section class="community wrap" id="community">
+  <p class="eyebrow">Community</p>
+  <h2>Ask, report, contribute</h2>
+  <ul class="linkrows">
+    <li><a href="{{url_file_request}}"><strong>Request a missing file</strong><span>Tell us which model or part you need.</span></a></li>
+    <li><a href="{{url_bug_report}}"><strong>Report a problem with a file</strong><span>Wrong dimension, broken link, file that will not open.</span></a></li>
+    <li><a href="{{url_contributing}}"><strong>Read the contributing guide</strong><span>How to fix a page or propose a corrected file.</span></a></li>
+    <li><a href="https://discord.com/invite/HAYbRrTsjN"><strong>Join the Keychron Discord</strong><span>Share builds and ask questions.</span></a></li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>Built by <a href="https://www.keychron.com">Keychron</a>. Generated from the <a href="{{repo_url}}">repository</a> on {{updated}}.</p>
+    <p><a href="{{repo_url}}">GitHub</a> · <a href="{{url_license}}">License</a> · <a href="https://www.keychron.com">keychron.com</a></p>
+  </div>
+</footer>
+
+<script src="app.js?v={{asset_version}}" defer></script>
+</body>
+</html>

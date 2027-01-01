@@ -69,7 +69,7 @@ PREFERRED_SERIES_ORDER = [
     "Mice",
     "Keycap Profiles",
 ]
-IGNORED_TOP_LEVEL_DIRS = {"docs", "scripts"}
+IGNORED_TOP_LEVEL_DIRS = {"docs", "scripts", "site", "_site"}
 
 # Series that are reference material rather than devices.
 NON_DEVICE_SERIES = {"Keycap Profiles"}
