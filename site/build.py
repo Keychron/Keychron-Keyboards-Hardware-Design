@@ -446,6 +446,8 @@ def build() -> None:
         REPO_ROOT / "docs" / "assets" / "keychron-keyboards-structures.webp",
         OUT_DIR / "assets" / "exploded-view.webp",
     )
+    # Some clients ask for /favicon.ico without reading the page.
+    shutil.copy2(SITE_DIR / "assets" / "favicon.ico", OUT_DIR / "favicon.ico")
     (OUT_DIR / "robots.txt").write_text("User-agent: *\nAllow: /\n", encoding="utf-8")
     # GitHub Pages: serve the files as they are, without a Jekyll pass.
     (OUT_DIR / ".nojekyll").write_text("", encoding="utf-8")

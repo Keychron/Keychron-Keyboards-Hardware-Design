@@ -52,8 +52,8 @@ body {
 
 img { display: block; max-width: 100%; height: auto; }
 
-a { color: inherit; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
-a:hover { color: var(--accent); }
+a { color: inherit; text-decoration-color: color-mix(in srgb, currentColor 50%, transparent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--ink); text-decoration-color: currentColor; }
 
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
 
@@ -188,7 +188,7 @@ p { margin: 0; }
 .series { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 12px 32px; padding-block: 20px; border-top: 1px solid var(--line); }
 .series[hidden] { display: none; }
 .series-head h3 a { text-decoration: none; }
-.series-head h3 a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
+.series-head h3 a:hover { text-decoration: underline; text-decoration-color: currentColor; }
 .series-meta { margin-top: 6px; font-family: var(--mono); font-size: 0.8rem; color: var(--muted); display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
 .series-parts { margin-top: 6px; font-size: 0.86rem; color: var(--muted); }
 .fw { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.04em; padding: 1px 6px; border: 1px solid var(--note); border-radius: 2px; color: var(--note); text-decoration: none; }
@@ -235,7 +235,7 @@ a.chip:hover { border-color: var(--ink); color: var(--ink); box-shadow: 2px 2px 
 .fwrow-note { color: var(--muted); }
 .fwrow-n { font-family: var(--mono); font-size: 0.82rem; color: var(--muted); }
 .fwrow-url { font-family: var(--mono); font-size: 0.82rem; color: var(--note); text-align: right; overflow-wrap: anywhere; }
-.fwrow a:hover .fwrow-url { text-decoration: underline; text-decoration-color: var(--accent); }
+.fwrow a:hover .fwrow-url { text-decoration: underline; text-decoration-color: var(--muted); }
 
 /* License */
 .license { padding-bottom: var(--section); }
@@ -259,7 +259,7 @@ a.chip:hover { border-color: var(--ink); color: var(--ink); box-shadow: 2px 2px 
 .linkrows strong { font-weight: 600; }
 .linkrows span { color: var(--muted); font-size: 0.95rem; }
 .linkrows a:hover { color: var(--ink); }
-.linkrows a:hover strong { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.linkrows a:hover strong { text-decoration: underline; text-decoration-color: currentColor; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 
 /* Footer */
 .foot { border-top: 1.5px solid var(--ink); padding-block: 26px; font-size: 0.9rem; color: var(--muted); }
