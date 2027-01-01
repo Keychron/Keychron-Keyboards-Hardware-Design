@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron Q1 Ultra 8K](https://www.keychron.com/products/keychron-q1-ultra-8k-wireless-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron ZMK Firmware](https://github.com/Keychron/zmk/tree/rtl8762g) (Q1 Ultra 8K source: [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q1_ultra_ansi), [ISO](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q1_ultra_iso), [JIS](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q1_ultra_jis))
+
 ![Q1 Ultra 8K](https://www.keychron.com/cdn/shop/files/Q1-Ultra-8K-Features.jpg?crop=center&height=1200&v=1767603594&width=1200)
 
 ## Current Repository Status
@@ -29,9 +31,13 @@
 | Polling Rate | 8,000 Hz |
 | Single-Key Scan Rate | 256 kHz |
 | Firmware | ZMK open-source firmware |
+| Firmware Source | Keychron ZMK (open source): [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q1_ultra_ansi) / [ISO](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q1_ultra_iso) / [JIS](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q1_ultra_jis) |
 
 ## Links
 
+- [Firmware Source (Q1 Ultra 8K, ANSI)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q1_ultra_ansi)
+- [Firmware Source (Q1 Ultra 8K, ISO)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q1_ultra_iso)
+- [Firmware Source (Q1 Ultra 8K, JIS)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q1_ultra_jis)
 - [Series Overview](../README.md)
 - [Q Ultra 8K Collection](https://www.keychron.com/collections/q-ultra-8k-series)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

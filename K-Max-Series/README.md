@@ -9,7 +9,7 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 
 | Model | Layout | Size | Knob | Firmware |
 |---|---|---|---|---|
-| [K0 Max](./K0%20Max/README.md) | Number pad | — | Yes | — |
+| [K0 Max](./K0%20Max/README.md) | Number pad | — | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k0_max) |
 | [K1 Max](./K1%20Max/README.md) | TKL Low-profile | 87-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/k1_max) |
 | [K2 Max](./K2%20Max/README.md) | 75% | 84-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/k2_max) |
 | [K3 Max](./K3%20Max/README.md) | 75% Low-profile | 84-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/k3_max) |
@@ -17,7 +17,7 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 | [K5 Max](./K5%20Max/README.md) | Full-size Low-profile | 108-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/k5_max) |
 | [K7 Max](./K7%20Max/README.md) | 65% Low-profile | 68-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/k7_max) |
 | [K8 Max](./K8%20Max/README.md) | TKL | 87-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/k8_max) |
-| [K9 Max](./K9%20Max/README.md) | 60% Low-profile | 61-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/k9_max) |
+| [K9 Max](./K9%20Max/README.md) | 60% Low-profile | 61-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k9_max) |
 | [K10 Max](./K10%20Max/README.md) | Full-size | 108-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/k10_max) |
 | [K11 Max](./K11%20Max/README.md) | Alice Low-profile | 68-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/k11_max) |
 | [K13 Max](./K13%20Max/README.md) | 80% Low-profile with numpad | 90-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/k13_max) |

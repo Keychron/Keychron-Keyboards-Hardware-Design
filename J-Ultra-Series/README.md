@@ -6,11 +6,15 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 
 ## Available Models
 
-| Model | Layout | Components | Firmware |
-|---|---|---|---|
-| [J6 Ultra 8K](<./J6 Ultra/README.md>) | 100% | Plate, PCB, Top Case, Bottom Case, Full Model | ZMK |
-| [J9 Ultra 8K](<./J9 Ultra/README.md>) | 75% | Plate, PCB, Top Case, Bottom Case, Full Model | ZMK |
-| [J11 Ultra 8K](<./J11 Ultra/README.md>) | 96% | Plate, PCB, Top Case, Bottom Case, Full Model | ZMK |
+| Model | Layout | Components | Firmware | Firmware Source |
+|---|---|---|---|---|
+| [J6 Ultra 8K](<./J6 Ultra/README.md>) | 100% | Plate, PCB, Top Case, Bottom Case, Full Model | ZMK | - |
+| [J9 Ultra 8K](<./J9 Ultra/README.md>) | 75% | Plate, PCB, Top Case, Bottom Case, Full Model | ZMK | [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_j9_ultra_ansi) |
+| [J11 Ultra 8K](<./J11 Ultra/README.md>) | 96% | Plate, PCB, Top Case, Bottom Case, Full Model | ZMK | - |
+
+## Open-Source Firmware
+
+This series runs [Keychron ZMK Firmware](https://github.com/Keychron/zmk/tree/rtl8762g), Keychron's open-source ZMK firmware for the Ultra 8K boards. Use the **Firmware Source** links above to open the source code for each linked model and layout.
 
 ## Repository Contents
 
@@ -36,6 +40,7 @@ J-Ultra-Series/
 
 ## Links
 
+- [J Ultra Series Firmware (ZMK)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 
 ## License

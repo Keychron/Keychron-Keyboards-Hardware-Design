@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron Q8 Max](https://www.keychron.com/products/keychron-q8-max-alice-layout-qmk-via-wireless-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([Q8 Max source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q8_max))
+
 ![Q8 Max](https://www.keychron.com/cdn/shop/files/Keychron-Q8-Max-QMK-VIA-Wireless-Custom-Mechanical-Keyboard-65-Percent-Alice-Layout-Aluminum-Black-Fully-Assembled-Knob-for-Mac-Windows-Linux-Gateron-Jupiter-Red.jpg?crop=center&height=1200&v=1705486679&width=1200)
 
 ## Current Repository Status
@@ -20,6 +22,7 @@
 | Polling Rate | 1,000 Hz |
 | Knob | Yes |
 | Firmware | QMK / VIA |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q8_max) |
 
 
 ## Downloads
@@ -38,6 +41,7 @@
 
 ## Links
 
+- [Firmware Source (Q8 Max)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q8_max)
 - [Series Overview](../README.md)
 - [Q Max Collection](https://www.keychron.com/collections/keychron-q-max-series-keyboard)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

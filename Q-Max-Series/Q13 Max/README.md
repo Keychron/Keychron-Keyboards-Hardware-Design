@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron Q13 Max](https://www.keychron.com/products/keychron-q13-max-alice-layout-qmk-wireless-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([Q13 Max source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q13_max))
+
 ![Q13 Max](https://www.keychron.com/cdn/shop/files/Keychron-Q13-Max-QMK-Wireless-Custom-Mechanical-Keyboard-96-percent-Alice-Layout-Aluminum-Black-Fully-Assembled-Knob-For-Mac-Windows-Linux-Gateron-Jupiter-Banana_5207ee18-0c3d-40c3-833f-d657cb1acf3c.jpg?crop=center&height=1200&v=1744968652&width=1200)
 
 ## Current Repository Status
@@ -20,6 +22,7 @@
 | Polling Rate | 1,000 Hz |
 | Knob | Yes |
 | Firmware | QMK |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q13_max) |
 
 
 ## Downloads
@@ -36,6 +39,7 @@
 
 ## Links
 
+- [Firmware Source (Q13 Max)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q13_max)
 - [Series Overview](../README.md)
 - [Q Max Collection](https://www.keychron.com/collections/keychron-q-max-series-keyboard)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron B1 Pro Ultra-Slim Wireless Keyboard](https://www.keychron.com/products/keychron-b1-pro-ultra-slim-wireless-keyboard)
 
+**Open-source firmware:** [Keychron ZMK Firmware](https://github.com/Keychron/zmk/tree/keychron_bpro) ([B1 Pro source](https://github.com/Keychron/zmk/tree/keychron_bpro/app/boards/shields/keychron/b1), [`b1n` variant](https://github.com/Keychron/zmk/tree/keychron_bpro/app/boards/shields/keychron/b1n))
+
 ![Keychron B1 Pro](https://www.keychron.com/cdn/shop/files/B1-Pro-Iconic-Features.jpg?crop=center&height=1200&v=1766558872&width=1200)
 
 ## Specifications
@@ -20,6 +22,7 @@
 | Battery | 800 mAh rechargeable li-polymer |
 | Wireless Working Time | Up to 8 months / 1200 hours |
 | Firmware | Keychron Launcher / ZMK |
+| Firmware Source | Keychron ZMK (open source): [`b1`](https://github.com/Keychron/zmk/tree/keychron_bpro/app/boards/shields/keychron/b1) / [`b1n`](https://github.com/Keychron/zmk/tree/keychron_bpro/app/boards/shields/keychron/b1n) |
 
 ## Included Files
 
@@ -50,6 +53,8 @@
 
 ## Links
 
+- [Firmware Source (B1 Pro)](https://github.com/Keychron/zmk/tree/keychron_bpro/app/boards/shields/keychron/b1)
+- [Firmware Source (B1 Pro, `b1n` variant)](https://github.com/Keychron/zmk/tree/keychron_bpro/app/boards/shields/keychron/b1n)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 
 ## License

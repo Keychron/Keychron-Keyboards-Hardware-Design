@@ -15,6 +15,7 @@ Study real CAD. Remix plates and cases. Design compatible accessories. Learn fro
 
 ## Latest Updates
 
+- **2027-01-01:** Linked 59 more model pages to their open-source firmware in [Keychron QMK](https://github.com/Keychron/qmk_firmware) and [Keychron ZMK](https://github.com/Keychron/zmk), covering the Q Max, K QMK, C Pro 8K, V 8K, B Pro, and K / Q / V Ultra 8K series among others.
 - **2026-12-31:** Linked the Q HE 8K series and J2 HE 8K model pages to their open-source firmware, [Keychron MKF](https://github.com/Keychron/MKF).
 - **2026-12-23:** Added Z6-87 Ultra 8K files.
 - **2026-12-08:** Added more V3 files.
@@ -280,7 +281,10 @@ See the [LICENSE](LICENSE) file for full terms.
 - [Keychron Firmware (Bluetooth boards)](https://github.com/Keychron/qmk_firmware/tree/bluetooth_playground/keyboards/keychron)
 - [Keychron Firmware (2.4 GHz wireless boards)](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron)
 - [Keychron Firmware (Hall Effect boards)](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron)
+- [Keychron Firmware (QMK, default branch `2025q3`)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron)
 - [Keychron Firmware (ZMK)](https://github.com/Keychron/zmk)
+- [Keychron Firmware (ZMK, Ultra 8K boards)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields)
+- [Keychron Firmware (ZMK, B Pro boards)](https://github.com/Keychron/zmk/tree/keychron_bpro/app/boards/shields/keychron)
 - [Keychron Firmware (MKF, magnetic switch 8K boards)](https://github.com/Keychron/MKF)
 - [Open source gaming mouse firmware (ZGM）](https://zgm.gg/)
 

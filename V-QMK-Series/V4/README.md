@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron V4 QMK Custom Mechanical Keyboard](https://www.keychron.com/products/keychron-v4-qmk-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([V4 source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/v4))
+
 ![Keychron V4 QMK](https://cdn.shopify.com/s/files/1/0059/0630/1017/products/Keychron-V4-QMK-VIA-custom-mechanical-keyboard-60-percent-layout-frosted-black-for-Mac-Windows-iOS-RGB-backlight-with-hot-swappable-Keychron-K-Pro-switch-red-V4-A1.jpg?v=1660558152)
 
 ## Specifications
@@ -20,6 +22,7 @@
 | Keycaps | Double-shot OSA PBT (fully assembled version) |
 | Backlight | South-facing RGB |
 | Firmware | QMK / Keychron Launcher |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/v4) |
 | Compatibility | macOS / Windows |
 | Dimensions | 303.85 × 117.09 mm |
 | Weight | 730 ± 10 g (fully assembled version) |
@@ -58,6 +61,7 @@
 
 ## Links
 
+- [Firmware Source (V4)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/v4)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 
 ## License

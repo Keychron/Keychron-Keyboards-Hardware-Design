@@ -8,13 +8,17 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 
 | Model | Layout | Size | Knob | Firmware |
 |---|---|---|---|---|
-| [K1 QMK](./K1%20QMK/README.md) | TKL Low-profile | 87-key | — | — |
-| [K2 QMK](./K2%20QMK/README.md) | 75% | 84-key | — | — |
-| [K3 QMK](./K3%20QMK/README.md) | 75% Low-profile | 84-key | — | — |
-| [K4 QMK](./K4%20QMK/README.md) | 96% | 100-key | — | — |
-| [K5 QMK](./K5%20QMK/README.md) | Full-size Low-profile | 108-key | — | — |
-| [K8 QMK](./K8%20QMK/README.md) | TKL | 87-key | — | — |
-| [K10 QMK](./K10%20QMK/README.md) | Full-size | 108-key | — | — |
+| [K1 QMK](./K1%20QMK/README.md) | TKL Low-profile | 87-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k1_version_6) |
+| [K2 QMK](./K2%20QMK/README.md) | 75% | 84-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k2_version_3) |
+| [K3 QMK](./K3%20QMK/README.md) | 75% Low-profile | 84-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k3_version_3) |
+| [K4 QMK](./K4%20QMK/README.md) | 96% | 100-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k4_version_3) |
+| [K5 QMK](./K5%20QMK/README.md) | Full-size Low-profile | 108-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k5_version_2) |
+| [K8 QMK](./K8%20QMK/README.md) | TKL | 87-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k8_version_2) |
+| [K10 QMK](./K10%20QMK/README.md) | Full-size | 108-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k10_version_2) |
+
+## Open-Source Firmware
+
+This series runs [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware), Keychron's open-source QMK firmware for Keychron and Lemokey keyboards. Use the **Firmware** links above to open the source code for each linked model.
 
 ## Repository Contents
 
@@ -83,4 +87,5 @@ See the [LICENSE](../LICENSE) file for full terms.
 ## Links
 
 - [Open Source Design Center](https://www.keychron.com/collections/keychron-open-source)
+- [K QMK Series Firmware (QMK)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

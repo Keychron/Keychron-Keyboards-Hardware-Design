@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron B6 Pro Ultra-Slim Wireless Keyboard](https://www.keychron.com/products/keychron-b6-pro-ultra-slim-wireless-keyboard)
 
+**Open-source firmware:** [Keychron ZMK Firmware](https://github.com/Keychron/zmk/tree/keychron_bpro) ([B6 Pro source](https://github.com/Keychron/zmk/tree/keychron_bpro/app/boards/shields/keychron/b6), [`b6n` variant](https://github.com/Keychron/zmk/tree/keychron_bpro/app/boards/shields/keychron/b6n))
+
 ![Keychron B6 Pro](http://www.keychron.com/cdn/shop/files/B6-Pro-Iconic-Features.jpg?crop=center&height=1200&v=1761279632&width=1200)
 
 ## Specifications
@@ -20,6 +22,7 @@
 | Battery | 800 mAh rechargeable li-polymer |
 | Wireless Working Time | Up to 8 months |
 | Firmware | Keychron Launcher / ZMK |
+| Firmware Source | Keychron ZMK (open source): [`b6`](https://github.com/Keychron/zmk/tree/keychron_bpro/app/boards/shields/keychron/b6) / [`b6n`](https://github.com/Keychron/zmk/tree/keychron_bpro/app/boards/shields/keychron/b6n) |
 
 ## Included Files
 
@@ -54,6 +57,8 @@
 
 ## Links
 
+- [Firmware Source (B6 Pro)](https://github.com/Keychron/zmk/tree/keychron_bpro/app/boards/shields/keychron/b6)
+- [Firmware Source (B6 Pro, `b6n` variant)](https://github.com/Keychron/zmk/tree/keychron_bpro/app/boards/shields/keychron/b6n)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 
 ## License

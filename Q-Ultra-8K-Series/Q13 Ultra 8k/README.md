@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron Q13 Ultra 8K](https://www.keychron.com/products/keychron-q13-ultra-8k-wireless-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron ZMK Firmware](https://github.com/Keychron/zmk/tree/rtl8762g) (Q13 Ultra 8K source: [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q13_ultra_ansi))
+
 ![Q13 Ultra 8K](https://www.keychron.com/cdn/shop/files/Keychron-Q13-Ultra-8K-Features.jpg?crop=center&height=1200&v=1772688212&width=1200)
 
 ## Current Repository Status
@@ -29,9 +31,11 @@
 | Polling Rate | 8,000 Hz |
 | Single-Key Scan Rate | 256 kHz |
 | Firmware | ZMK open-source firmware |
+| Firmware Source | Keychron ZMK (open source): [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q13_ultra_ansi) |
 
 ## Links
 
+- [Firmware Source (Q13 Ultra 8K, ANSI)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_q13_ultra_ansi)
 - [Series Overview](../README.md)
 - [Q Ultra 8K Collection](https://www.keychron.com/collections/q-ultra-8k-series)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

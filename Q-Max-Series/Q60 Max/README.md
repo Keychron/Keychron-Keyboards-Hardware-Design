@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron Q60 Max](https://www.keychron.com/products/keychron-q60-max-qmk-via-wireless-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([Q60 Max source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q60_max))
+
 ![Q60 Max](https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-Q60-Max-QMK-VIA-Custom-Mechanical-Keyboard-1.jpg?v=1701933718)
 
 ## Specifications
@@ -18,6 +20,7 @@
 | Switch Support | Hot-swappable 3-pin and 5-pin MX mechanical switches |
 | Keycaps | Cherry dye-sub PBT |
 | Firmware | QMK |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q60_max) |
 
 ## Included Files
 
@@ -50,6 +53,7 @@
 
 ## Links
 
+- [Firmware Source (Q60 Max)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q60_max)
 - [Series Overview](../README.md)
 - [Q Max Collection](https://www.keychron.com/collections/keychron-q-max-series-keyboard)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

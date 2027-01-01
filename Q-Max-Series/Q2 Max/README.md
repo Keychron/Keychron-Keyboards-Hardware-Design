@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron Q2 Max](https://www.keychron.com/products/keychron-q2-max-qmk-via-wireless-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([Q2 Max source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q2_max))
+
 ![Q2 Max](https://www.keychron.com/cdn/shop/files/Q2-Max-Iconic-Features.jpg?crop=center&height=1200&v=1754098803&width=1200)
 
 ## Current Repository Status
@@ -20,6 +22,7 @@
 | Polling Rate | 1,000 Hz |
 | Knob | Yes |
 | Firmware | QMK / VIA |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q2_max) |
 
 
 ## Downloads
@@ -44,6 +47,7 @@
 
 ## Links
 
+- [Firmware Source (Q2 Max)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q2_max)
 - [Series Overview](../README.md)
 - [Q Max Collection](https://www.keychron.com/collections/keychron-q-max-series-keyboard)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

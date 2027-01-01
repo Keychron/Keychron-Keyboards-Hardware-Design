@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron Q3 Max](https://www.keychron.com/products/keychron-q3-max-qmk-via-wireless-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([Q3 Max source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q3_max))
+
 ![Q3 Max](https://www.keychron.com/cdn/shop/files/Q3Max-Iconic-Features.jpg?crop=center&height=1200&v=1753756038&width=1200)
 
 ## Current Repository Status
@@ -20,6 +22,7 @@
 | Polling Rate | 1,000 Hz |
 | Knob | Yes |
 | Firmware | QMK / VIA |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q3_max) |
 
 
 ## Downloads
@@ -43,6 +46,7 @@
 
 ## Links
 
+- [Firmware Source (Q3 Max)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q3_max)
 - [Series Overview](../README.md)
 - [Q Max Collection](https://www.keychron.com/collections/keychron-q-max-series-keyboard)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

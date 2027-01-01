@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron V3 QMK Custom Mechanical Keyboard](https://www.keychron.com/products/keychron-v3-qmk-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([V3 source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/v3))
+
 ![Keychron V3](https://cdn.shopify.com/s/files/1/0059/0630/1017/t/5/assets/keychronv3custommechanicalkeyboardwithqmkviacarbonblackversion-1665384169419.jpg?v=1665384171)
 
 ## Specifications
@@ -20,6 +22,7 @@
 | Keycaps | Double-shot OSA PBT |
 | Knob | Optional, depending on version |
 | Firmware | QMK / Keychron Launcher |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/v3) |
 
 ## Included Files
 
@@ -114,6 +117,7 @@
 
 ## Links
 
+- [Firmware Source (V3)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/v3)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 
 ## License

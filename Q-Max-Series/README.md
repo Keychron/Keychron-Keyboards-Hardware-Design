@@ -6,20 +6,24 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 
 ## Available Models
 
-| Model | Layout | Size | Knob | Firmware |
-|---|---|---|---|---|
-| [Q0 Max](./Q0%20Max/README.md) | Numpad | 27-key | Yes | QMK / VIA |
-| [Q1 Max](./Q1%20Max/README.md) | 75% | Compact | Yes | QMK / VIA |
-| [Q2 Max](./Q2%20Max/README.md) | 65% | Compact | Yes | QMK / VIA |
-| [Q3 Max](./Q3%20Max/README.md) | 80% | TKL | Yes | QMK / VIA |
-| [Q5 Max](./Q5%20Max/README.md) | 96% | Compact | Yes | QMK / VIA |
-| [Q6 Max](./Q6%20Max/README.md) | Full-size | 104-key | Yes | QMK / VIA |
-| [Q8 Max](./Q8%20Max/README.md) | 65% Alice | Alice | Yes | QMK / VIA |
-| [Q10 Max](./Q10%20Max/README.md) | 75% Alice | Alice | Yes | QMK / VIA |
-| [Q12 Max](./Q12%20Max/README.md) | 96% Southpaw | Southpaw | Yes | QMK / VIA |
-| [Q13 Max](./Q13%20Max/README.md) | 96% Alice | Alice | Yes | QMK / VIA |
-| [Q14 Max](./Q14%20Max/README.md) | 96% Alice Southpaw | Alice | Yes | QMK / VIA |
-| [Q15 Max](./Q15%20Max/README.md) | Ortholinear | Compact | Yes | QMK / VIA |
+| Model | Layout | Size | Knob | Firmware | Firmware Source |
+|---|---|---|---|---|---|
+| [Q0 Max](./Q0%20Max/README.md) | Numpad | 27-key | Yes | QMK / VIA | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q0_max) |
+| [Q1 Max](./Q1%20Max/README.md) | 75% | Compact | Yes | QMK / VIA | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q1_max) |
+| [Q2 Max](./Q2%20Max/README.md) | 65% | Compact | Yes | QMK / VIA | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q2_max) |
+| [Q3 Max](./Q3%20Max/README.md) | 80% | TKL | Yes | QMK / VIA | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q3_max) |
+| [Q5 Max](./Q5%20Max/README.md) | 96% | Compact | Yes | QMK / VIA | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q5_max) |
+| [Q6 Max](./Q6%20Max/README.md) | Full-size | 104-key | Yes | QMK / VIA | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q6_max) |
+| [Q8 Max](./Q8%20Max/README.md) | 65% Alice | Alice | Yes | QMK / VIA | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q8_max) |
+| [Q10 Max](./Q10%20Max/README.md) | 75% Alice | Alice | Yes | QMK / VIA | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q10_max) |
+| [Q12 Max](./Q12%20Max/README.md) | 96% Southpaw | Southpaw | Yes | QMK / VIA | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q12_max) |
+| [Q13 Max](./Q13%20Max/README.md) | 96% Alice | Alice | Yes | QMK / VIA | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q13_max) |
+| [Q14 Max](./Q14%20Max/README.md) | 96% Alice Southpaw | Alice | Yes | QMK / VIA | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q14_max) |
+| [Q15 Max](./Q15%20Max/README.md) | Ortholinear | Compact | Yes | QMK / VIA | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q15_max) |
+
+## Open-Source Firmware
+
+This series runs [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware), Keychron's open-source QMK firmware for Keychron and Lemokey keyboards. Use the **Firmware Source** links above to open the source code for each linked model.
 
 ## Repository Contents
 
@@ -87,4 +91,5 @@ See the [LICENSE](../LICENSE) file for full terms.
 
 - [Open Source Design Center](https://www.keychron.com/collections/keychron-open-source)
 - [Q Max Collection](https://www.keychron.com/collections/keychron-q-max-series-keyboard)
+- [Q Max Series Firmware (QMK)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

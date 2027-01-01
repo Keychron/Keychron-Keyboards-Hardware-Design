@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron J5 QMK Wireless Mechanical Keyboard](https://www.keychron.com/products/keychron-j5-qmk-wireless-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([J5 source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/j5))
+
 ![Keychron J5](https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-J5-QMK-Wireless-Mechanical-Keyboard-page3.jpg?v=1757924236)
 
 ## Specifications
@@ -13,6 +15,7 @@
 | Layout | 100% full-size |
 | Connectivity | 2.4 GHz / Bluetooth / USB-C wired |
 | Firmware | QMK / Keychron Launcher |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/j5) |
 | Hot-swap | Yes, depending on version |
 | Plate Material | Aluminum |
 | Keycaps | Double-shot PBT |
@@ -49,6 +52,7 @@
 
 ## Links
 
+- [Firmware Source (J5)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/j5)
 - [Product Page](https://www.keychron.com/products/keychron-j5-qmk-wireless-mechanical-keyboard)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 

@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron K3 Ultra 8K](https://www.keychron.com/products/keychron-k3-ultra-8k-wireless-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron ZMK Firmware](https://github.com/Keychron/zmk/tree/rtl8762g) (K3 Ultra 8K source: [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_k3_ultra_ansi), [ISO](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_k3_ultra_iso))
+
 ![K3 Ultra 8K](https://www.keychron.com/cdn/shop/files/Keychron-K3-Ultra-8K-Wireless-Custom-MechanicalKeyboard-1.jpg?v=1774260926&width=1000)
 
 ## Specifications
@@ -19,6 +21,7 @@
 | Connectivity | 2.4 GHz / Bluetooth 5.2 / Type-C Wired |
 | Polling Rate | 8000 Hz / 2000 Hz / 1000 Hz |
 | Firmware | ZMK / Keychron Launcher |
+| Firmware Source | Keychron ZMK (open source): [ANSI](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_k3_ultra_ansi) / [ISO](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_k3_ultra_iso) |
 
 ## Included Files
 
@@ -52,6 +55,8 @@
 
 ## Links
 
+- [Firmware Source (K3 Ultra 8K, ANSI)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_k3_ultra_ansi)
+- [Firmware Source (K3 Ultra 8K, ISO)](https://github.com/Keychron/zmk/tree/rtl8762g/app/boards/shields/keychron_k3_ultra_iso)
 - [K Ultra 8K Collection](https://www.keychron.com/collections/k-ultra-8k-series)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 

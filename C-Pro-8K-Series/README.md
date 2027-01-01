@@ -8,11 +8,15 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 
 | Model | Layout | Size | Knob | Firmware | Status |
 |---|---|---|---|---|---|
-| [C1 Pro 8K](./C1%20Pro%208K/README.md) | TKL | 87-key | — | — | Folder only |
-| [C2 Pro 8K](./C2%20Pro%208K/README.md) | Full-size | 104-key | — | — | Folder only |
-| [C3 Pro 8K](./C3%20Pro%208K/README.md) | TKL | 87-key | — | — | Files published |
+| [C1 Pro 8K](./C1%20Pro%208K/README.md) | TKL | 87-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/c1_pro_8k) | Folder only |
+| [C2 Pro 8K](./C2%20Pro%208K/README.md) | Full-size | 104-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/c2_pro_8k) | Folder only |
+| [C3 Pro 8K](./C3%20Pro%208K/README.md) | TKL | 87-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/c3_pro_8k) | Files published |
 
 `Folder only` means the model directory exists, but design files have not been uploaded yet.
+
+## Open-Source Firmware
+
+This series runs [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware), Keychron's open-source QMK firmware for Keychron and Lemokey keyboards. Use the **Firmware** links above to open the source code for each linked model.
 
 ## Repository Contents
 
@@ -60,4 +64,5 @@ See the [LICENSE](../LICENSE) file for full terms.
 ## Links
 
 - [Open Source Design Center](https://www.keychron.com/collections/keychron-open-source)
+- [C Pro 8K Series Firmware (QMK)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

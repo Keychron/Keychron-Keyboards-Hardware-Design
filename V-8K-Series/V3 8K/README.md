@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron V3 8K](https://www.keychron.com/products/keychron-v3-8k-qmk-wired-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([V3 8K source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/v3_8k))
+
 ![V3 8K](https://www.keychron.com/cdn/shop/files/Keychron-V3-8K-Features.jpg?crop=center&height=1200&v=1773105036&width=1200)
 
 ## Current Repository Status
@@ -28,6 +30,7 @@
 | Polling Rate | 8,000 Hz |
 | Keycaps | PBT |
 | Firmware | QMK |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/v3_8k) |
 | Knob | Yes |
 
 
@@ -53,6 +56,7 @@
 
 ## Links
 
+- [Firmware Source (V3 8K)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/v3_8k)
 - [Series Overview](../README.md)
 - [V 8K Collection](https://www.keychron.com/collections/v-8k-series)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

@@ -6,10 +6,14 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 
 ## Available Models
 
-| Model | Layout | Size | Versions |
-|---|---|---|---|
-| [L1](./L1/README.md) | 75% | Compact | Knob |
-| [L3](./L3/README.md) | TKL | 80% | Knob |
+| Model | Layout | Size | Versions | Firmware Source |
+|---|---|---|---|---|
+| [L1](./L1/README.md) | 75% | Compact | Knob | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/lemokey/l1) |
+| [L3](./L3/README.md) | TKL | 80% | Knob | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/lemokey/l3) |
+
+## Open-Source Firmware
+
+This series runs [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware), Keychron's open-source QMK firmware for Keychron and Lemokey keyboards. Use the **Firmware Source** links above to open the source code for each linked model.
 
 ## Current Product Lineup
 
@@ -61,4 +65,5 @@ See the [LICENSE](../LICENSE) file for full terms.
 ## Links
 
 - [Open Source Design Center](https://www.keychron.com/collections/keychron-open-source)
+- [L Series Firmware (QMK)](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/lemokey)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

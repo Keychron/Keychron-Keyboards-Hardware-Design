@@ -4,6 +4,8 @@
 
 **Product page:** [Keychron K9 Max](https://www.keychron.com/products/keychron-k9-max-qmk-wireless-custom-mechanical-keyboard)
 
+**Open-source firmware:** [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware) ([K9 Max source](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k9_max))
+
 ![K9 Max](https://www.keychron.com/cdn/shop/files/Keychron-K9-Max-QMK-Wireless-Custom-Mechanical-Keyboard-60-Percent-Layout-Fully-Assembled-for-Mac-Windows-Linux-Keychron-Milk-POM-Switch-Red.jpg?crop=center&height=1200&v=1752635235&width=1200)
 
 ## Specifications
@@ -18,6 +20,7 @@
 | Polling Rate | 1000 Hz (2.4 GHz) |
 | Hot-swap | Yes (Keychron low-profile optical/MX-compatible product family positioning) |
 | Firmware | QMK / VIA |
+| Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k9_max) |
 
 ## Included Files
 
@@ -54,6 +57,7 @@
 
 ## Links
 
+- [Firmware Source (K9 Max)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k9_max)
 - [Series Overview](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design/blob/main/K-Max-Series/README.md)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)
 
