@@ -10,12 +10,15 @@ Production-grade hardware design files for Keychron keyboards and mice.
 
 Study real CAD. Remix plates and cases. Design compatible accessories. Learn from how real products are built.
 
+**Website:** [hardware.keychron.com](https://hardware.keychron.com), with a searchable index of every model.
+
 > This project is source-available. Personal and educational use is allowed. Original compatible accessories and add-ons are not subject to the commercial-use restriction in this license, but you may not copy and sell Keychron keyboards or mice, and you may not use Keychron trademarks as your own branding.
 
 ![Keychron hardware design hero](docs/assets/hero-keychron-hardware-design.jpg)
 
 ## Latest Updates
 
+- **2027-01-01:** Launched the project website at [hardware.keychron.com](https://hardware.keychron.com). It has a searchable index of every model and is rebuilt from the model pages on every update.
 - **2027-01-01:** The model table below and the [Repository Inventory](docs/repo-inventory.md) are now generated from the model pages and refreshed automatically, so they show which models have files today. Also corrected out-of-date status notes and broken links on model and series pages.
 - **2027-01-01:** Linked 59 more model pages to their open-source firmware in [Keychron QMK](https://github.com/Keychron/qmk_firmware) and [Keychron ZMK](https://github.com/Keychron/zmk), covering the Q Max, K QMK, C Pro 8K, V 8K, B Pro, and K / Q / V Ultra 8K series among others.
 - **2026-12-31:** Linked the Q HE 8K series and J2 HE 8K model pages to their open-source firmware, [Keychron MKF](https://github.com/Keychron/MKF).
@@ -227,6 +230,7 @@ See the [LICENSE](LICENSE) file for full terms.
 
 ## Links
 
+- [Project Website](https://hardware.keychron.com)
 - [Keychron Website](https://www.keychron.com)
 - [Keychron Discord Community](https://discord.com/invite/HAYbRrTsjN)
 - [Keychron Firmware (QMK, main branch)](https://github.com/Keychron/qmk_firmware/tree/master/keyboards/keychron)
