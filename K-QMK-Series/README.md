@@ -12,13 +12,13 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 | [K2 QMK](./K2%20QMK/README.md) | 75% | 84-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k2_version_3) |
 | [K3 QMK](./K3%20QMK/README.md) | 75% Low-profile | 84-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k3_version_3) |
 | [K4 QMK](./K4%20QMK/README.md) | 96% | 100-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k4_version_3) |
-| [K5 QMK](./K5%20QMK/README.md) | Full-size Low-profile | 108-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k5_version_2) |
-| [K8 QMK](./K8%20QMK/README.md) | TKL | 87-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k8_version_2) |
-| [K10 QMK](./K10%20QMK/README.md) | Full-size | 108-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k10_version_2) |
+| [K5 QMK](./K5%20QMK/README.md) | Full-size Low-profile | 108-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3_dev/keyboards/keychron/k5_version_2) / [backup](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k5_version_2) |
+| [K8 QMK](./K8%20QMK/README.md) | TKL | 87-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3_dev/keyboards/keychron/k8_version_2) / [backup](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k8_version_2) |
+| [K10 QMK](./K10%20QMK/README.md) | Full-size | 108-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3_dev/keyboards/keychron/k10_version_2) / [backup](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k10_version_2) |
 
 ## Open-Source Firmware
 
-This series runs [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware), Keychron's open-source QMK firmware for Keychron and Lemokey keyboards. Use the **Firmware** links above to open the source code for each linked model.
+This series runs [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmware), Keychron's open-source QMK firmware for Keychron and Lemokey keyboards. Use the **Firmware** links above to open the source code for each linked model. K5 QMK, K8 QMK, and K10 QMK link to the `2025q3_dev` development branch, with the earlier `wls_2025q1` branch kept as a backup link.
 
 ## Repository Contents
 
