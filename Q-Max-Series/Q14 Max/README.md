@@ -8,11 +8,6 @@
 
 ![Q14 Max](https://www.keychron.com/cdn/shop/files/Keychron-Q14-Max-QMK-Wireless-Custom-Mechanical-Keyboard-96-Percent-Alice-Layout-Aluminum-Black-Fully-Assembled-Knob-for-Mac-Windows-Linux-Gateron-Jupiter-Red.jpg?crop=center&height=1200&v=1718699469&width=1200)
 
-## Current Repository Status
-
-- This folder is ready for future hardware design uploads for the Q14 Max.
-- No local `stp`, `dwg`, `dxf`, `pdf`, or related CAD assets are included yet.
-
 ## Product Snapshot
 
 | Spec | Detail |
@@ -23,7 +18,6 @@
 | Knob | Yes |
 | Firmware | QMK |
 | Firmware Source | [Keychron QMK (open source)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/q14_max) |
-
 
 ## Downloads
 

@@ -30,13 +30,14 @@ This series folder currently includes model folders for:
 - [V6 Ultra 8K](./V6%20Ultra%208K/README.md)
 - [V10 Ultra 8K](./V10%20Ultra%208K/README.md)
 
-The folders are ready for future `stp`, `dwg`, `dxf`, `pdf`, or related hardware uploads.
+Files are published model by model: open a model page to see its **Downloads** table. The [Repository Inventory](../docs/repo-inventory.md) lists which models in this series have files and which are still waiting for an upload.
 
 ## Download Files
 
 | File | Description | Format |
 |---|---|---|
-| **Future CAD assets** | Placeholder folders ready for case, plate, or full-model releases | STP / DWG / DXF / PDF |
+| **Published CAD files** | Case, plate, PCB, and full-model files on the model pages that list downloads | STP / DWG / DXF / PDF |
+| **Future CAD assets** | Model pages still waiting for case, plate, or full-model releases | STP / DWG / DXF / PDF |
 
 ## Opening the Files
 

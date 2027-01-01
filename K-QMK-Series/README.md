@@ -22,7 +22,7 @@ This series runs [Keychron QMK Firmware](https://github.com/Keychron/qmk_firmwar
 
 ## Repository Contents
 
-This series folder currently contains hardware files for:
+This series folder currently includes model folders for:
 
 - [K1 QMK](./K1%20QMK/README.md)
 - [K2 QMK](./K2%20QMK/README.md)

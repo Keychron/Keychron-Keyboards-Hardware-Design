@@ -8,7 +8,7 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 
 | Model | Layout | Size | Knob | Firmware |
 |---|---|---|---|---|
-| [P1 HE](./P1%20HE/README.md) | 75% | 81-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron/p1_he) |
+| [P1 HE](./P1%20HE/README.md) | 75% | 81-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/lemokey/p1_he) |
 | [P2 HE](./P2%20HE/README.md) | 65% | Compact | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/lemokey/p2_he) |
 | [P3 HE](./P3%20HE/README.md) | 80% | TKL | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/lemokey/p3_he) |
 
@@ -61,5 +61,5 @@ See the [LICENSE](../LICENSE) file for full terms.
 ## Links
 
 - [Open Source Design Center](https://www.keychron.com/collections/keychron-open-source)
-- [P HE Series Firmware (QMK Hall Effect branch)](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron)
+- [P HE Series Firmware (QMK)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/lemokey)
 - [Main Repository](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design)

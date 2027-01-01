@@ -8,8 +8,8 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 
 | Model | Layout | Size | Firmware |
 |---|---|---|---|
-| [Q0 Plus](./Q0%20Plus/README.md) | Numpad | — | [Link](https://github.com/Keychron/qmk_firmware/tree/master/keyboards/keychron/q0_plus) |
-| [Q1](./Q1/README.md) | 75% | 82-key | [Link](https://github.com/Keychron/qmk_firmware/tree/master/keyboards/keychron/q1) |
+| [Q0 Plus](./Q0%20Plus/README.md) | Numpad | — | [Link](https://github.com/Keychron/qmk_firmware/tree/master/keyboards/keychron/q0/plus) |
+| [Q1](./Q1/README.md) | 75% | 82-key | [v1](https://github.com/Keychron/qmk_firmware/tree/master/keyboards/keychron/q1v1) / [v2](https://github.com/Keychron/qmk_firmware/tree/master/keyboards/keychron/q1v2) |
 | [Q2](./Q2/README.md) | 65% | 68-key | [Link](https://github.com/Keychron/qmk_firmware/tree/master/keyboards/keychron/q2) |
 | [Q3](./Q3/README.md) | TKL | 87-key | [Link](https://github.com/Keychron/qmk_firmware/tree/master/keyboards/keychron/q3) |
 | [Q4](./Q4/README.md) | 60% | 61-key | [Link](https://github.com/Keychron/qmk_firmware/tree/master/keyboards/keychron/q4) |

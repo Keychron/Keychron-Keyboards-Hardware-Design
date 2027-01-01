@@ -20,6 +20,7 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 | [G1](./G1/README.md) | Wireless Gaming | Gaming |
 | [G2](./G2/README.md) | Wireless Gaming | Gaming |
 | [G3](./G3/README.md) | Wireless Ultra-light Gaming | Gaming |
+| [G4](./G4/README.md) | Wireless Ergonomic Gaming | Gaming |
 | [G5](./G5/README.md) | Wireless Ultra-light Gaming | Gaming |
 | [G6 HE](./G6%20HE/README.md) | Wireless Competitive Gaming | Gaming |
 | [G9 HE](./G9%20HE/README.md) | Wireless Competitive Gaming | Gaming |
@@ -27,6 +28,7 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 | [BM24](./BM24/README.md) | Wireless Office | Productivity |
 | [BM25](./BM25/README.md) | Wireless Office | Productivity |
 | [BM27](./BM27/README.md) | Wireless Ergonomic Office | Productivity |
+| [Nape Pro](./Nape%20Pro/README.md) | Trackball | Productivity |
 
 ## Current Product Lineup
 

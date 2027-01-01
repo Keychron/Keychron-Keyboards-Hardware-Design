@@ -18,7 +18,7 @@
 | Polling Rate | 1000 Hz (wired) |
 | Hot-swap | Optional (RGB hot-swappable version) |
 | Firmware | QMK / VIA |
-| Firmware Source | [Link](https://github.com/Keychron/qmk_firmware/tree/bluetooth_playground/keyboards/keychron/k17_pro) |
+| Firmware Source | [Link](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k17_pro) |
 
 ## Included Files
 
@@ -57,7 +57,7 @@
 
 ## Links
 
-- [Firmware Source (K17 Pro)](https://github.com/Keychron/qmk_firmware/tree/bluetooth_playground/keyboards/keychron/k17_pro)
+- [Firmware Source (K17 Pro)](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/k17_pro)
 - [Series Overview](../README.md)
 
 ## License

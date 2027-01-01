@@ -27,3 +27,9 @@ ehthumbs.db
 # IDE
 .vscode/
 .idea/
+
+# Local README previews
+*.preview.html
+
+# Python cache from docs/scripts
+__pycache__/

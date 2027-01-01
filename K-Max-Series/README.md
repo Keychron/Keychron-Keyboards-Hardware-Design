@@ -13,7 +13,7 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 | [K1 Max](./K1%20Max/README.md) | TKL Low-profile | 87-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/k1_max) |
 | [K2 Max](./K2%20Max/README.md) | 75% | 84-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/k2_max) |
 | [K3 Max](./K3%20Max/README.md) | 75% Low-profile | 84-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/k3_max) |
-| [K4 Max](./K4%20Max/README.md) | 96% | 100-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/k4_max) |
+| [K4 Max](./K4%20Max/README.md) | 96% | 100-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/keychron/k4_max) |
 | [K5 Max](./K5%20Max/README.md) | Full-size Low-profile | 108-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/k5_max) |
 | [K7 Max](./K7%20Max/README.md) | 65% Low-profile | 68-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/k7_max) |
 | [K8 Max](./K8%20Max/README.md) | TKL | 87-key | — | [Link](https://github.com/Keychron/qmk_firmware/tree/wireless_playground/keyboards/keychron/k8_max) |
@@ -49,7 +49,7 @@ As of April 8, 2026, the Keychron K Max collection lists the following K Max pro
 - [K11 Max](https://www.keychron.com/products/keychron-k11-max-qmk-via-wireless-custom-mechanical-keyboard)
 - [K13 Max](https://www.keychron.com/products/keychron-k13-max-qmk-via-wireless-custom-mechanical-keyboard)
 - [K13 Max ISO Layout Collection](https://www.keychron.com/collections/keychron-wireless-keyboards/products/keychron-k13-max-qmk-wireless-custom-mechanical-keyboard-iso-layout-collection?page=1)
-- [K15 Max](https://www.keychron.com/products/keychron-k15-max-alice-layout-qmk-via-wireless-custom-mechanical-keyboard)
+- [K15 Max](https://www.keychron.com/products/keychron-k15-max-alice-layout-qmk-wireless-custom-mechanical-keyboard)
 - [K17 Max](https://www.keychron.com/products/keychron-k17-max-qmk-via-wireless-custom-mechanical-keyboard)
 - [K17 Max ISO Layout Collection](https://www.keychron.com/products/keychron-k17-max-qmk-wireless-custom-mechanical-keyboard-iso-layout-collection)
 

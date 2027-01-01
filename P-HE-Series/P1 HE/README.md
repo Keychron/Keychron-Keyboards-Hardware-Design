@@ -20,7 +20,7 @@
 | Rapid Trigger | Yes |
 | Adjustable Actuation | 0.2 - 3.8 mm |
 | Firmware | QMK / Lemokey Launcher / VIA |
-| Firmware Source | [Link](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron/p1_he) |
+| Firmware Source | [Link](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/lemokey/p1_he) |
 
 ## Included Files
 
@@ -61,7 +61,7 @@
 
 ## Links
 
-- [Firmware Source (P1 HE)](https://github.com/Keychron/qmk_firmware/tree/hall_effect_playground/keyboards/keychron/p1_he)
+- [Firmware Source (P1 HE)](https://github.com/Keychron/qmk_firmware/tree/2025q3/keyboards/lemokey/p1_he)
 - [Series Overview](../README.md)
 
 ## License

@@ -15,8 +15,8 @@ Part of the [Keychron Keyboards Hardware Design](https://github.com/Keychron/Key
 | [Q5 Pro](./Q5%20Pro/README.md) | 96% | 97-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/bluetooth_playground/keyboards/keychron/q5_pro) |
 | [Q6 Pro](./Q6%20Pro/README.md) | Full-size | 108-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/bluetooth_playground/keyboards/keychron/q6_pro) |
 | [Q8 Pro](./Q8%20Pro/README.md) | Alice | 69-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/bluetooth_playground/keyboards/keychron/q8_pro) |
-| [Q10 Pro](./Q10%20Pro/README.md) | 75% Alice | 82-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/bluetooth_playground/keyboards/keychron/q10_pro) |
-| [Q13 Pro](./Q13%20Pro/README.md) | Alice 96% | 96-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/bluetooth_playground/keyboards/keychron/q13_pro) |
+| [Q10 Pro](./Q10%20Pro/README.md) | 75% Alice | 82-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/q10_pro) |
+| [Q13 Pro](./Q13%20Pro/README.md) | Alice 96% | 96-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/wls_2025q1/keyboards/keychron/q13_pro) |
 | [Q14 Pro](./Q14%20Pro/README.md) | Alice 96% | 97-key | Yes | [Link](https://github.com/Keychron/qmk_firmware/tree/bluetooth_playground/keyboards/keychron/q14_pro) |
 
 ## Current Product Lineup
