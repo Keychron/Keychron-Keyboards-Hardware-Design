@@ -88,7 +88,7 @@
 <section class="models wrap" id="models">
   <p class="eyebrow">Index</p>
   <h2>Find your model</h2>
-  <p class="section-lead">{{total_models}} model pages in {{series_count}} series. Each model opens its page on GitHub, where the Downloads table lists every file.</p>
+  <p class="section-lead">{{total_models}} model pages in {{series_count}} series. Search by name or open a series. Each model links to its page on GitHub, where the Downloads table lists every file.</p>
 
   <div class="finder">
     <div class="finder-search">
@@ -104,7 +104,10 @@
   <p class="legend">
     <span class="legend-item"><span class="chip chip-demo">Model<span class="chip-n">12</span></span> number of design files</span>
     <span class="legend-item"><span class="chip chip-pending chip-demo">Model</span> page published, files not uploaded yet</span>
-    <span class="legend-count" id="finder-count" role="status" aria-live="polite"></span>
+    <span class="legend-end">
+      <button class="textbtn" id="series-toggle" type="button" hidden>Open all series</button>
+      <span class="legend-count" id="finder-count" role="status" aria-live="polite"></span>
+    </span>
   </p>
 
   <div class="series-list" id="series-list">

@@ -10,7 +10,7 @@ Source for the website that introduces this repository: [hardware.keychron.com](
 |---|---|
 | `template.html` | Page structure and all fixed wording |
 | `styles.css` | Styling, including the dark theme |
-| `app.js` | Search and filters for the model index |
+| `app.js` | Search, filters and opening series in the model index |
 | `build.py` | Fills the template and writes the finished site to `_site/` |
 | `assets/` | Images used only by the site |
 

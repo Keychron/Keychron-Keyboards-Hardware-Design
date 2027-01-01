@@ -1,5 +1,6 @@
-// Model index: search, type filter, and "only models with files".
-// The full list is in the HTML; this script only hides what does not match.
+// Model index: search, type filter, "only models with files", and opening series.
+// The full list is in the HTML as one closed <details> per series; this script
+// hides what does not match and opens the series that a search finds.
 (function () {
   "use strict";
 
@@ -8,20 +9,51 @@
   var count = document.getElementById("finder-count");
   var empty = document.getElementById("finder-empty");
   var list = document.getElementById("series-list");
+  var toggle = document.getElementById("series-toggle");
   if (!search || !list) return;
 
   var buttons = Array.prototype.slice.call(document.querySelectorAll(".seg"));
   var seriesRows = Array.prototype.slice.call(list.querySelectorAll(".series"));
   var total = list.querySelectorAll(".chip").length;
   var group = "all";
+  // A search, or a type filter that leaves only a few series, opens what it finds.
+  var AUTO_OPEN_MAX_SERIES = 6;
+  var autoOpened = false;
+  // Series the visitor opened by hand. Opening matches automatically does not
+  // touch this, so clearing the search puts the index back as it was.
+  var opened = [];
 
   function squash(text) {
     return text.toLowerCase().replace(/[\s\-_]+/g, "");
   }
 
+  function remember(row, isOpen) {
+    var at = opened.indexOf(row);
+    if (isOpen && at === -1) opened.push(row);
+    if (!isOpen && at !== -1) opened.splice(at, 1);
+  }
+
+  function visibleRows() {
+    return seriesRows.filter(function (row) {
+      return !row.hidden;
+    });
+  }
+
+  function updateToggle() {
+    if (!toggle) return;
+    var rows = visibleRows();
+    var allOpen = rows.length > 0 && rows.every(function (row) {
+      return row.open;
+    });
+    toggle.hidden = rows.length === 0;
+    toggle.textContent = allOpen ? "Close all series" : "Open all series";
+    toggle.setAttribute("aria-expanded", allOpen ? "true" : "false");
+  }
+
   function apply() {
     var query = squash(search.value);
     var shown = 0;
+    var rowsShown = 0;
 
     seriesRows.forEach(function (row) {
       var groupMatch = group === "all" || row.getAttribute("data-group") === group;
@@ -36,11 +68,27 @@
       });
       row.hidden = visibleInRow === 0;
       shown += visibleInRow;
+      if (visibleInRow) rowsShown += 1;
+
+      var label = row.querySelector(".series-n");
+      if (label) {
+        var models = visibleInRow || Number(label.getAttribute("data-total"));
+        label.textContent = models + (models === 1 ? " model" : " models");
+      }
     });
+
+    var auto = Boolean(query) || (group !== "all" && rowsShown <= AUTO_OPEN_MAX_SERIES);
+    if (auto || autoOpened) {
+      seriesRows.forEach(function (row) {
+        row.open = auto ? !row.hidden : opened.indexOf(row) !== -1;
+      });
+    }
+    autoOpened = auto;
 
     empty.hidden = shown !== 0;
     count.textContent =
       shown === total ? "Showing all " + total + " models" : "Showing " + shown + " of " + total + " models";
+    updateToggle();
   }
 
   buttons.forEach(function (button) {
@@ -52,6 +100,30 @@
       apply();
     });
   });
+
+  seriesRows.forEach(function (row) {
+    var summary = row.querySelector("summary");
+    if (!summary) return;
+    // A click on the row flips it right after this handler, so the new state is the opposite.
+    summary.addEventListener("click", function () {
+      remember(row, !row.open);
+    });
+    row.addEventListener("toggle", updateToggle);
+  });
+
+  if (toggle) {
+    toggle.addEventListener("click", function () {
+      var rows = visibleRows();
+      var open = !rows.every(function (row) {
+        return row.open;
+      });
+      rows.forEach(function (row) {
+        row.open = open;
+        remember(row, open);
+      });
+      updateToggle();
+    });
+  }
 
   search.addEventListener("input", apply);
   onlyFiles.addEventListener("change", apply);
