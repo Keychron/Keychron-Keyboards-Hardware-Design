@@ -1,6 +1,7 @@
-// Model index: search, type filter, "only models with files", and opening series.
-// The full list is in the HTML as one closed <details> per series; this script
-// hides what does not match and opens the series that a search finds.
+// Model index: search, filters by type, firmware and part, "only models with
+// files", and opening series. The full list is in the HTML as one closed
+// <details> per series; this script hides what does not match and opens the
+// series that a search finds.
 (function () {
   "use strict";
 
@@ -12,11 +13,16 @@
   var toggle = document.getElementById("series-toggle");
   if (!search || !list) return;
 
-  var buttons = Array.prototype.slice.call(document.querySelectorAll(".seg"));
+  var buttons = Array.prototype.slice.call(document.querySelectorAll(".seg[data-group]"));
+  var firmwareButtons = Array.prototype.slice.call(document.querySelectorAll(".seg[data-firmware]"));
+  var partButtons = Array.prototype.slice.call(document.querySelectorAll(".seg[data-part]"));
   var seriesRows = Array.prototype.slice.call(list.querySelectorAll(".series"));
   var total = list.querySelectorAll(".chip").length;
   var group = "all";
-  // A search, or a type filter that leaves only a few series, opens what it finds.
+  // Filters add up: a model has to match all of them.
+  var firmware = "";
+  var parts = [];
+  // A search, or a filter that leaves only a few series, opens what it finds.
   var AUTO_OPEN_MAX_SERIES = 6;
   var autoOpened = false;
   // Series the visitor opened by hand. Opening matches automatically does not
@@ -50,6 +56,10 @@
     toggle.setAttribute("aria-expanded", allOpen ? "true" : "false");
   }
 
+  function has(chip, name, value) {
+    return chip.getAttribute(name).split("|").indexOf(value) !== -1;
+  }
+
   function apply() {
     var query = squash(search.value);
     var shown = 0;
@@ -62,7 +72,11 @@
         var match =
           groupMatch &&
           (!query || squash(chip.getAttribute("data-search")).indexOf(query) !== -1) &&
-          (!onlyFiles.checked || chip.getAttribute("data-files") === "1");
+          (!onlyFiles.checked || chip.getAttribute("data-files") === "1") &&
+          (!firmware || has(chip, "data-firmware", firmware)) &&
+          parts.every(function (part) {
+            return has(chip, "data-parts", part);
+          });
         chip.parentNode.hidden = !match;
         if (match) visibleInRow += 1;
       });
@@ -77,7 +91,8 @@
       }
     });
 
-    var auto = Boolean(query) || (group !== "all" && rowsShown <= AUTO_OPEN_MAX_SERIES);
+    var filtered = group !== "all" || Boolean(firmware) || parts.length > 0;
+    var auto = Boolean(query) || (filtered && rowsShown <= AUTO_OPEN_MAX_SERIES);
     if (auto || autoOpened) {
       seriesRows.forEach(function (row) {
         row.open = auto ? !row.hidden : opened.indexOf(row) !== -1;
@@ -97,6 +112,30 @@
       buttons.forEach(function (other) {
         other.setAttribute("aria-pressed", other === button ? "true" : "false");
       });
+      apply();
+    });
+  });
+
+  // One firmware at a time; pressing it again clears it.
+  firmwareButtons.forEach(function (button) {
+    button.addEventListener("click", function () {
+      var kind = button.getAttribute("data-firmware");
+      firmware = firmware === kind ? "" : kind;
+      firmwareButtons.forEach(function (other) {
+        other.setAttribute("aria-pressed", other.getAttribute("data-firmware") === firmware ? "true" : "false");
+      });
+      apply();
+    });
+  });
+
+  // Any number of parts; each one narrows the list further.
+  partButtons.forEach(function (button) {
+    button.addEventListener("click", function () {
+      var part = button.getAttribute("data-part");
+      var at = parts.indexOf(part);
+      if (at === -1) parts.push(part);
+      else parts.splice(at, 1);
+      button.setAttribute("aria-pressed", at === -1 ? "true" : "false");
       apply();
     });
   });
@@ -124,6 +163,13 @@
       updateToggle();
     });
   }
+
+  // "/" jumps to the search, unless the visitor is already typing somewhere.
+  document.addEventListener("keydown", function (event) {
+    if (event.key !== "/" || event.ctrlKey || event.metaKey || event.altKey || event.target === search) return;
+    event.preventDefault();
+    search.focus();
+  });
 
   search.addEventListener("input", apply);
   onlyFiles.addEventListener("change", apply);

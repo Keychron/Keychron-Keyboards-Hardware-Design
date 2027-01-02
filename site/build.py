@@ -94,6 +94,15 @@ PART_ROWS = [
 ]
 PART_OTHER = "Other"
 
+# Part filter in the model index: the inventory's labels, in the order shown.
+# Labels not listed here ("Case", "2D Drawing") get no button.
+PART_FILTERS = [
+    "Full Model", "Top Case", "Bottom Case", "Plate", "PCB",
+    "Knob", "Stabilizer", "Keycap", "PTFE Feet", "Receiver",
+]
+# A 3D file named only after the product is that product's full model.
+PART_ALIAS = {"3D Model": "Full Model"}
+
 
 def load_inventory_module():
     spec = importlib.util.spec_from_file_location(
@@ -187,15 +196,19 @@ def collect(inv_module) -> dict:
                     series_firmware.append(kind)
             for ext, count in manifest["extensions"].items():
                 formats[FORMAT_NAME.get(ext, "Other")] += count
+            model_parts: set[str] = set()
             for url in manifest["urls"]:
                 labels = inv_module.components_for([url])
                 shown = next((name for label, name in PART_ROWS if label in labels), PART_OTHER)
                 parts[shown] += 1
+                model_parts.update(PART_ALIAS.get(label, label) for label in labels)
             models.append(
                 {
                     "name": manifest["display_name"],
                     "url": tree_url(manifest["path"]),
                     "files": manifest["file_count"],
+                    "firmware": kinds,
+                    "parts": [label for label in PART_FILTERS if label in model_parts],
                 }
             )
         series_rows.append(
@@ -294,15 +307,19 @@ def render_series(data: dict) -> str:
         chips = []
         for model in series["models"]:
             search = esc((model["name"] + " " + series["name"]).lower())
+            facets = (
+                f'data-firmware="{esc("|".join(model["firmware"]))}" '
+                f'data-parts="{esc("|".join(model["parts"]))}"'
+            )
             if model["files"]:
                 chips.append(
-                    f'<li><a class="chip" href="{esc(model["url"])}" data-search="{search}" data-files="1" '
+                    f'<li><a class="chip" href="{esc(model["url"])}" data-search="{search}" data-files="1" {facets} '
                     f'title="{esc(model["name"])}: {plural(model["files"], "design file")}">'
                     f'{esc(model["name"])}<span class="chip-n">{model["files"]}</span></a></li>'
                 )
             else:
                 chips.append(
-                    f'<li><a class="chip chip-pending" href="{esc(model["url"])}" data-search="{search}" data-files="0" '
+                    f'<li><a class="chip chip-pending" href="{esc(model["url"])}" data-search="{search}" data-files="0" {facets} '
                     f'title="{esc(model["name"])}: page published, files not uploaded yet">'
                     f'{esc(model["name"])}</a></li>'
                 )
@@ -346,6 +363,24 @@ def render_filters(data: dict) -> str:
                 f'{GROUP_LABEL[key]}<span>{groups[key]}</span></button>'
             )
     return "\n".join(out)
+
+
+def render_firmware_filters(data: dict) -> str:
+    return "\n".join(
+        f'<button type="button" class="seg" data-firmware="{kind}" aria-pressed="false">'
+        f'{kind}<span>{data["firmware_models"][kind]}</span></button>'
+        for kind in FIRMWARE
+        if data["firmware_models"].get(kind)
+    )
+
+
+def render_part_filters(data: dict) -> str:
+    present = {label for series in data["series"] for model in series["models"] for label in model["parts"]}
+    return "\n".join(
+        f'<button type="button" class="seg" data-part="{label}" aria-pressed="false">{label}</button>'
+        for label in PART_FILTERS
+        if label in present
+    )
 
 
 def render_firmware(data: dict) -> str:
@@ -420,6 +455,8 @@ def build() -> None:
         "parts_rows": render_parts(data),
         "formats": render_formats(data),
         "filters": render_filters(data),
+        "firmware_filters": render_firmware_filters(data),
+        "part_filters": render_part_filters(data),
         "series": render_series(data),
         "firmware_rows": render_firmware(data),
         "url_license": blob_url("LICENSE"),

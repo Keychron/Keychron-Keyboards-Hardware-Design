@@ -92,13 +92,27 @@
 
   <div class="finder">
     <div class="finder-search">
-      <label for="model-search">Search models</label>
-      <input id="model-search" type="search" placeholder="Try Q1 Max, K8 Pro or M6" autocomplete="off" spellcheck="false">
+      <label for="model-search">Search models <kbd class="finder-key" aria-hidden="true">/</kbd></label>
+      <input id="model-search" type="search" placeholder="Try Q1 Max, K8 Pro or M6" autocomplete="off" spellcheck="false" aria-keyshortcuts="/">
     </div>
     <div class="finder-filters" role="group" aria-label="Filter by type">
 {{filters}}
     </div>
     <label class="finder-check" for="only-files"><input id="only-files" type="checkbox"> Only models with files</label>
+    <div class="finder-more">
+      <div class="finder-group" role="group" aria-labelledby="filter-firmware">
+        <p class="finder-label" id="filter-firmware">Firmware</p>
+        <div class="finder-filters">
+{{firmware_filters}}
+        </div>
+      </div>
+      <div class="finder-group" role="group" aria-labelledby="filter-parts">
+        <p class="finder-label" id="filter-parts">Parts</p>
+        <div class="finder-filters">
+{{part_filters}}
+        </div>
+      </div>
+    </div>
   </div>
 
   <p class="legend">

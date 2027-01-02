@@ -158,7 +158,7 @@ p { margin: 0; }
 .models { padding-block: var(--section); }
 .finder { margin-top: 30px; display: flex; flex-wrap: wrap; align-items: end; gap: 16px 22px; padding: 18px; background: var(--sheet); border: 1.5px solid var(--ink); }
 .finder-search { flex: 1 1 280px; display: grid; gap: 6px; }
-.finder-search label { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+.finder-search label, .finder-label { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
 .finder-search input {
   width: 100%; padding: 11px 14px;
   font: inherit; color: var(--ink);
@@ -166,7 +166,10 @@ p { margin: 0; }
 }
 .finder-search input::placeholder { color: var(--muted); opacity: 0.85; }
 .finder-search input:focus { border-color: var(--ink); }
+.finder-key { margin-left: 4px; padding: 0 6px; font: inherit; border: 1px solid var(--line); border-radius: 2px; }
 .finder-filters { display: flex; flex-wrap: wrap; gap: 6px; }
+.finder-more { flex: 1 0 100%; display: flex; flex-wrap: wrap; gap: 16px 22px; }
+.finder-group { display: grid; gap: 6px; align-content: start; }
 .seg {
   display: inline-flex; align-items: center; gap: 8px;
   padding: 10px 14px;
@@ -319,6 +322,11 @@ a.chip:hover { border-color: var(--ink); color: var(--ink); box-shadow: 2px 2px 
   .formats li { grid-template-columns: 48px minmax(0, 1fr) 44px; }
   .fmt-note { display: none; }
   .legend-end { margin-left: 0; width: 100%; justify-content: space-between; }
+}
+
+/* No keyboard, no shortcut to show. */
+@media (hover: none) {
+  .finder-key { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
