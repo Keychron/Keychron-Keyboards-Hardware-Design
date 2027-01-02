@@ -113,7 +113,14 @@ COMPONENT_RULES = [
     ("Case", re.compile(r"\bcase\b")),
     ("Plate", re.compile(r"\bplate\b")),
     ("PCB", re.compile(r"\bpcb\b")),
-    ("Knob", re.compile(r"\b(knob|encoder)\b")),
+    # "Non Knob", "No Knob" and "Without Knob" name the version that has no knob.
+    (
+        "Knob",
+        re.compile(
+            r"(?<!\bnon )(?<!\bno )(?<!\bwithout )(?<!\bw o )(?<!\bwo )"
+            r"\b(knob|encoder)\b"
+        ),
+    ),
     ("Stabilizer", re.compile(r"\bstabilizers?\b")),
     ("Keycap", re.compile(r"\b(key ?caps?|profile)\b")),
     ("PTFE Feet", re.compile(r"\b(ptfe|feet)\b")),

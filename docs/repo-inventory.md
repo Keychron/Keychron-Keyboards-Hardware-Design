@@ -306,7 +306,7 @@ These model pages exist, but no CAD files have been uploaded for them yet.
 | Model | Design Files | Formats | Components |
 |---|---:|---|---|
 | [V2](../V-QMK-Series/V2/README.md) | 9 | `.stp` ×6, `.dwg` ×3 | Full Model, Top Case, Bottom Case, Plate, PCB, Knob |
-| [V3](../V-QMK-Series/V3/README.md) | 34 | `.dwg` ×12, `.stp` ×10, `.dxf` ×6, `.pdf` ×6 | Full Model, Top Case, Bottom Case, Plate, PCB, Knob |
+| [V3](../V-QMK-Series/V3/README.md) | 34 | `.dwg` ×12, `.stp` ×10, `.dxf` ×6, `.pdf` ×6 | Full Model, Top Case, Bottom Case, Plate, PCB |
 | [V4](../V-QMK-Series/V4/README.md) | 6 | `.stp` ×3, `.dwg` ×2, `.pdf` ×1 | Full Model, Top Case, Bottom Case, Plate, PCB |
 
 ### V 8K Series
